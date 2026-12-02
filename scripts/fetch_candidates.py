@@ -39,6 +39,22 @@ ECONTALK_CURATED_TARGETS = {
     "Bryan Caplan on the Case Against Education": "机制核心 · 教育的信号传递假说与真实产出",
     "Nassim Nicholas Taleb on Rationality, Risk, and Skin in the Game": "经典长青 · 切身利害(Stake)与真实世界的风险不对称",
     "Sam Quinones on Heroin, the Opioid Epidemic, and Dreamland": "成瘾与社会 · 芬太尼危机与阿片类成瘾的社会解体",
+    "Philip Tetlock on Superforecasting": "经典长青 · 信息源可靠度本身与超级预测校准",
+    "Chris Arnade on Dignity": "经典长青 · 一线非虚构纪实与真实尊严",
+    "Matthew Crawford on Why We Drive": "经典长青 · 具身行动、技艺与技术平台控制权",
+    "Ben Sasse on Faith, Family, and Facing Death": "真切Stake · 胰腺癌晚期直面死亡与工作狂偶像崩塌",
+    "The Status Game (with Will Storr)": "人生母题 · 地位游戏、比较评判与群体归属",
+    "The Unseen Work: Stewart Brand on Maintenance and Civilization": "普世母题 · 维护工作与文明存续的隐形分母",
+    "Coase, the Rules of the Game, and the Costs of Perfection": "机制核心 · 追求完美判罚的隐性代价与制度边界",
+    "Let Me Be Forgotten (with Lowry Pressly)": "近期关心 · 全面记录时代的自发性与成长空间",
+    "Leon Kass on the Wisdom of Rousseau": "人生母题 · 精读卢梭：技术、社交比较与自我感",
+    "The Hidden Cause of the Industrial Revolution": "机制核心 · 工业革命的产权立法分母",
+    "The Magic of Tokyo (with Joe McReynolds)": "机制核心 · 东京活力的低摩擦分区与小店生态",
+    "Meritocracy, Exams, and the Knowledge That Matters": "机制核心 · 考试选拔与领域专有知识的边界",
+    "Nature, Nurture, and Identical Twins (with David Bessis)": "实证分母 · 拆解同卵双胞胎研究的方法论漏洞",
+    "The Death of Reading (with James Marriott)": "普世母题 · 深度阅读退场与信息时代的理性基础",
+    "The Case for Sunshine (with Rowan Jacobsen)": "风险判断 · 日晒收益与皮肤癌恐惧的风险分母",
+    "The Mattering Instinct (with Rebecca Newberger Goldstein)": "人生母题 · 渴望被当回事的本能与孤独极化",
 }
 
 # Known user exclusions from Obsidian Vault (already listened / in active queue)
