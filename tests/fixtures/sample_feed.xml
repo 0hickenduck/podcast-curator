@@ -1,9 +1,10 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:podcast="https://podcastindex.org/namespace/1.0">
   <channel>
     <title>Sample Podcast Show</title>
     <link>https://example.com/podcast</link>
     <description>A sample test podcast feed</description>
+    <language>en-us</language>
     <item>
       <title>Recent Episode One</title>
       <link>https://example.com/ep1</link>
@@ -11,6 +12,7 @@
       <pubDate>Fri, 20 Nov 2026 12:00:00 +0000</pubDate>
       <enclosure url="https://example.com/audio/ep1.mp3" type="audio/mpeg" length="12345678" />
       <itunes:duration>42:15</itunes:duration>
+      <podcast:transcript url="https://example.com/transcripts/ep1.vtt" type="text/vtt" language="en" />
       <content:encoded><![CDATA[<p>Detailed show notes with <strong>HTML formatting</strong> and &amp; entities.</p>]]></content:encoded>
     </item>
     <item>

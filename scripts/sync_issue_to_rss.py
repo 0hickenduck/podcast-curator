@@ -1,5 +1,9 @@
 #!/usr/bin/env python3
-"""Sync checked episodes from GitHub issue bodies into curated.xml RSS feed."""
+"""Publish curated episodes into language-specific RSS feeds (curated-en.xml / curated-ja.xml).
+
+Supports direct publishing by candidate IDs (--ids / --ids-file / --body-file --include-unchecked)
+as well as optional GitHub Issue checkbox sync (used by .github/workflows/sync_curated.yml).
+"""
 
 import argparse
 import datetime
@@ -11,7 +15,51 @@ import sys
 import urllib.request
 import xml.etree.ElementTree as ET
 
+try:
+    import yaml
+except ImportError:  # Optional: only needed if falling back to sources.yaml for language
+    yaml = None
+
 ITUNES_NS = "http://www.itunes.com/dtds/podcast-1.0.dtd"
+PODCAST_NS = "https://podcastindex.org/namespace/1.0"
+REPO_URL = "https://github.com/0hickenduck/podcast-curator"
+
+CHANNEL_DEFAULTS = {
+    "en": {
+        "title": "Curated · English",
+        "description": "Hand-picked English podcast episodes curated from followed feeds. Audio links point to the original publishers.",
+        "language": "en",
+    },
+    "ja": {
+        "title": "Curated · 日本語",
+        "description": "厳選した日本語ポッドキャストエピソード。音声リンクは元の配信元を参照します。",
+        "language": "ja",
+    },
+}
+
+
+def normalize_language(lang: str | None) -> str:
+    if not lang:
+        return ""
+    cleaned = lang.strip().lower().replace("_", "-")
+    if not cleaned:
+        return ""
+    return cleaned.split("-", 1)[0]
+
+
+def load_source_languages(sources_path: str) -> dict[str, str]:
+    if not sources_path or not os.path.exists(sources_path) or yaml is None:
+        return {}
+    with open(sources_path, "r", encoding="utf-8") as f:
+        data = yaml.safe_load(f) or {}
+    mapping: dict[str, str] = {}
+    for entry in data.get("feeds") or []:
+        if isinstance(entry, dict):
+            url = (entry.get("url") or "").strip()
+            lang = normalize_language(entry.get("language"))
+            if url and lang:
+                mapping[url] = lang
+    return mapping
 
 
 def get_issue_bodies(body_file: str | None) -> list[str]:
@@ -48,13 +96,16 @@ def get_issue_bodies(body_file: str | None) -> list[str]:
             issues = json.load(resp)
         return [iss["body"] for iss in issues if iss.get("body")]
 
-    print("Error: No --body-file provided and GITHUB_EVENT_PATH is not set.", file=sys.stderr)
+    print("Error: Provide --ids, --ids-file, --body-file, or run with GITHUB_EVENT_PATH.", file=sys.stderr)
     sys.exit(1)
 
 
-def parse_checked_ids(bodies: list[str]) -> list[str]:
-    pattern = re.compile(r"^\s*[-*]\s+\[[xX]\]\s+.*?\b([0-9a-f]{10})\b")
-    checked_ids = []
+def parse_checked_ids(bodies: list[str], include_unchecked: bool = False) -> list[str]:
+    if include_unchecked:
+        pattern = re.compile(r"^\s*[-*]\s+\[[xX ]\]\s+.*?\b([0-9a-f]{10})\b")
+    else:
+        pattern = re.compile(r"^\s*[-*]\s+\[[xX]\]\s+.*?\b([0-9a-f]{10})\b")
+    ids = []
     seen = set()
     for body in bodies:
         for line in body.splitlines():
@@ -63,74 +114,109 @@ def parse_checked_ids(bodies: list[str]) -> list[str]:
                 ep_id = m.group(1).lower()
                 if ep_id not in seen:
                     seen.add(ep_id)
-                    checked_ids.append(ep_id)
-    return checked_ids
+                    ids.append(ep_id)
+    return ids
+
+
+def parse_direct_ids(raw_ids: list[str] | None, ids_file: str | None) -> list[str]:
+    tokens: list[str] = []
+    if raw_ids:
+        for item in raw_ids:
+            tokens.extend(re.findall(r"\b[0-9a-fA-F]{10}\b", item))
+    if ids_file:
+        with open(ids_file, "r", encoding="utf-8") as f:
+            tokens.extend(re.findall(r"\b[0-9a-fA-F]{10}\b", f.read()))
+    ids = []
+    seen = set()
+    for tok in tokens:
+        ep_id = tok.lower()
+        if ep_id not in seen:
+            seen.add(ep_id)
+            ids.append(ep_id)
+    return ids
+
+
+def create_empty_rss_tree(lang: str) -> ET.ElementTree:
+    meta = CHANNEL_DEFAULTS.get(lang, CHANNEL_DEFAULTS["en"])
+    root = ET.Element("rss", {"version": "2.0"})
+    channel = ET.SubElement(root, "channel")
+    ET.SubElement(channel, "title").text = meta["title"]
+    ET.SubElement(channel, "link").text = REPO_URL
+    ET.SubElement(channel, "description").text = meta["description"]
+    ET.SubElement(channel, "language").text = meta["language"]
+    ET.SubElement(channel, f"{{{ITUNES_NS}}}author").text = "podcast-curator"
+    return ET.ElementTree(root)
 
 
 def create_item_element(ep: dict) -> ET.Element:
     item = ET.Element("item")
 
-    show = ep.get("show", "").strip()
-    title = ep.get("title", "").strip()
+    show = (ep.get("show") or "").strip()
+    title = (ep.get("title") or "").strip()
     full_title = f"{show} — {title}" if show and title else (title or show)
 
     title_elem = ET.SubElement(item, "title")
     title_elem.text = full_title
 
     guid_elem = ET.SubElement(item, "guid", {"isPermaLink": "false"})
-    guid_elem.text = ep.get("guid", "")
+    guid_elem.text = (ep.get("guid") or "").strip()
 
     enclosure_attrs = {
-        "url": ep.get("enclosure_url", ""),
-        "type": ep.get("enclosure_type", "audio/mpeg"),
-        "length": str(ep.get("enclosure_length", "0")),
+        "url": (ep.get("enclosure_url") or "").strip(),
+        "type": (ep.get("enclosure_type") or "").strip() or "audio/mpeg",
+        "length": str(ep.get("enclosure_length") or "").strip() or "0",
     }
     ET.SubElement(item, "enclosure", enclosure_attrs)
 
     pub_date_elem = ET.SubElement(item, "pubDate")
-    pub_date_elem.text = ep.get("pub_date", "")
+    pub_date_elem.text = (ep.get("pub_date") or "").strip()
 
     link_elem = ET.SubElement(item, "link")
-    link_elem.text = ep.get("link", "")
+    link_elem.text = (ep.get("link") or "").strip()
 
     desc_elem = ET.SubElement(item, "description")
-    desc_elem.text = ep.get("notes", "")
+    desc_elem.text = ep.get("notes") or ""
 
-    duration = str(ep.get("duration", "")).strip()
+    feed_url = (ep.get("feed_url") or "").strip()
+    if show or feed_url:
+        source_attrs = {"url": feed_url} if feed_url else {}
+        source_elem = ET.SubElement(item, "source", source_attrs)
+        source_elem.text = show or feed_url
+
+    duration = str(ep.get("duration") or "").strip()
     if duration:
         dur_elem = ET.SubElement(item, f"{{{ITUNES_NS}}}duration")
         dur_elem.text = duration
 
+    for tr in ep.get("transcripts") or []:
+        if not isinstance(tr, dict):
+            continue
+        url = (tr.get("url") or "").strip()
+        if not url:
+            continue
+        tr_attrs = {"url": url}
+        for attr in ("type", "language", "rel"):
+            val = (tr.get(attr) or "").strip()
+            if val:
+                tr_attrs[attr] = val
+        ET.SubElement(item, f"{{{PODCAST_NS}}}transcript", tr_attrs)
+
     return item
 
 
-def main():
-    parser = argparse.ArgumentParser(description="Sync checked issue recommendations to curated.xml")
-    parser.add_argument("--body-file", help="Path to markdown issue body file (for testing)")
-    parser.add_argument("--candidates", default="candidates.json", help="Path to candidates.json")
-    parser.add_argument("--rss", default="curated.xml", help="Path to curated.xml RSS feed")
-    args = parser.parse_args()
-
-    bodies = get_issue_bodies(args.body_file)
-    checked_ids = parse_checked_ids(bodies)
-    if not checked_ids:
-        print("No checked episode IDs found.")
-        sys.exit(0)
-
-    if not os.path.exists(args.candidates):
-        print(f"Error: Candidates file '{args.candidates}' not found.", file=sys.stderr)
-        sys.exit(1)
-
-    with open(args.candidates, "r", encoding="utf-8") as f:
-        candidates_data = json.load(f)
-    candidates_by_id = {ep["id"]: ep for ep in candidates_data.get("episodes", []) if "id" in ep}
-
+def write_episodes_to_rss(rss_path: str, episodes: list[dict], default_lang: str = "en") -> int:
     ET.register_namespace("itunes", ITUNES_NS)
-    tree = ET.parse(args.rss)
+    ET.register_namespace("podcast", PODCAST_NS)
+
+    if os.path.exists(rss_path):
+        tree = ET.parse(rss_path)
+    else:
+        tree = create_empty_rss_tree(default_lang)
+
     root = tree.getroot()
     channel = root.find("channel")
     if channel is None:
-        print(f"Error: No <channel> found in '{args.rss}'", file=sys.stderr)
+        print(f"Error: No <channel> found in '{rss_path}'", file=sys.stderr)
         sys.exit(1)
 
     existing_guids = set()
@@ -140,20 +226,15 @@ def main():
             existing_guids.add(guid_elem.text.strip())
 
     episodes_to_add = []
-    for ep_id in checked_ids:
-        if ep_id not in candidates_by_id:
-            print(f"Warning: Episode ID '{ep_id}' not found in {args.candidates}", file=sys.stderr)
-            continue
-        ep = candidates_by_id[ep_id]
-        guid = ep.get("guid", "").strip()
+    for ep in episodes:
+        guid = (ep.get("guid") or "").strip()
         if not guid or guid in existing_guids:
             continue
         episodes_to_add.append(ep)
         existing_guids.add(guid)
 
     if not episodes_to_add:
-        print("No new episodes to add.")
-        sys.exit(0)
+        return 0
 
     # Sort newly added episodes newest first
     episodes_to_add.sort(key=lambda x: x.get("published", ""), reverse=True)
@@ -190,16 +271,103 @@ def main():
             channel.append(item_elem)
         else:
             channel.insert(first_item_idx + offset, item_elem)
-        show = ep.get("show", "").strip()
-        title = ep.get("title", "").strip()
-        print(f"Added: {show} — {title} ({ep['id']})")
+        show = (ep.get("show") or "").strip()
+        title = (ep.get("title") or "").strip()
+        print(f"Added to {rss_path}: {show} — {title} ({ep['id']})")
 
     ET.indent(tree, space="  ")
-    with open(args.rss, "wb") as f:
+    out_dir = os.path.dirname(rss_path)
+    if out_dir:
+        os.makedirs(out_dir, exist_ok=True)
+    with open(rss_path, "wb") as f:
         tree.write(f, encoding="utf-8", xml_declaration=True)
         f.write(b"\n")
 
-    print(f"Total added: {len(episodes_to_add)} episode(s).")
+    return len(episodes_to_add)
+
+
+def main():
+    parser = argparse.ArgumentParser(
+        description="Publish curated episodes to language-specific RSS feeds (curated-en.xml / curated-ja.xml)"
+    )
+    parser.add_argument("--ids", nargs="+", help="Direct candidate episode IDs to publish (space- or comma-separated)")
+    parser.add_argument("--ids-file", help="Path to file containing candidate episode IDs to publish")
+    parser.add_argument("--body-file", help="Path to markdown issue body file")
+    parser.add_argument(
+        "--include-unchecked",
+        action="store_true",
+        help="With --body-file, include both unchecked (- [ ]) and checked (- [x]) episode IDs",
+    )
+    parser.add_argument("--candidates", default="candidates.json", help="Path to candidates.json")
+    parser.add_argument("--sources", default="sources.yaml", help="Path to sources.yaml (fallback language map)")
+    parser.add_argument("--rss-en", default="curated-en.xml", help="Path to English curated RSS feed")
+    parser.add_argument("--rss-ja", default="curated-ja.xml", help="Path to Japanese curated RSS feed")
+    parser.add_argument(
+        "--rss",
+        default=None,
+        help="Optional single RSS path override (bypasses en/ja routing; primarily for custom tests)",
+    )
+    args = parser.parse_args()
+
+    selected_ids: list[str] = []
+    if args.ids or args.ids_file:
+        selected_ids.extend(parse_direct_ids(args.ids, args.ids_file))
+    if args.body_file or (not args.ids and not args.ids_file):
+        bodies = get_issue_bodies(args.body_file)
+        for ep_id in parse_checked_ids(bodies, include_unchecked=args.include_unchecked):
+            if ep_id not in selected_ids:
+                selected_ids.append(ep_id)
+
+    if not selected_ids:
+        print("No episode IDs selected.")
+        sys.exit(0)
+
+    if not os.path.exists(args.candidates):
+        print(f"Error: Candidates file '{args.candidates}' not found.", file=sys.stderr)
+        sys.exit(1)
+
+    with open(args.candidates, "r", encoding="utf-8") as f:
+        candidates_data = json.load(f)
+    candidates_by_id = {ep["id"]: ep for ep in candidates_data.get("episodes", []) if "id" in ep}
+    source_langs = load_source_languages(args.sources)
+
+    rss_by_lang = {
+        "en": args.rss_en,
+        "ja": args.rss_ja,
+    }
+
+    buckets: dict[tuple[str, str], list[dict]] = {}
+    for ep_id in selected_ids:
+        if ep_id not in candidates_by_id:
+            print(f"Warning: Episode ID '{ep_id}' not found in {args.candidates}", file=sys.stderr)
+            continue
+        ep = candidates_by_id[ep_id]
+        lang = normalize_language(ep.get("language")) or source_langs.get((ep.get("feed_url") or "").strip(), "")
+
+        if args.rss:
+            target_path = args.rss
+            target_lang = lang or "en"
+        else:
+            if lang not in rss_by_lang:
+                print(
+                    f"Warning: Episode '{ep_id}' ({ep.get('show', '')}) has unsupported or missing language "
+                    f"'{lang}'; skipped (expected one of {sorted(rss_by_lang)}).",
+                    file=sys.stderr,
+                )
+                continue
+            target_path = rss_by_lang[lang]
+            target_lang = lang
+
+        buckets.setdefault((target_path, target_lang), []).append(ep)
+
+    total_added = 0
+    for (target_path, target_lang), eps in buckets.items():
+        total_added += write_episodes_to_rss(target_path, eps, default_lang=target_lang)
+
+    if total_added == 0:
+        print("No new episodes to add.")
+    else:
+        print(f"Total added: {total_added} episode(s).")
 
 
 if __name__ == "__main__":

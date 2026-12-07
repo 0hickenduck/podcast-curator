@@ -26,7 +26,7 @@ jobs:
         with:
           python-version: '3.11'
 
-      - name: Sync issue to RSS
+      - name: Sync checked issue picks to bilingual RSS feeds
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
@@ -34,12 +34,12 @@ jobs:
 
       - name: Commit and push changes
         run: |
-          if ! git diff --quiet curated.xml; then
+          if ! git diff --quiet curated-en.xml curated-ja.xml; then
             git config user.name "github-actions[bot]"
             git config user.email "41898283+github-actions[bot]@users.noreply.github.com"
-            git add curated.xml
+            git add curated-en.xml curated-ja.xml
             git commit -m "Add curated episodes"
             git push
           else
-            echo "No changes in curated.xml"
+            echo "No changes in curated-en.xml or curated-ja.xml"
           fi

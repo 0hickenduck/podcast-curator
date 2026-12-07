@@ -103,8 +103,21 @@ def extract_notes(item: ET.Element) -> str:
     return ""
 
 
+ITUNES_NS = "http://www.itunes.com/dtds/podcast-1.0.dtd"
+PODCAST_NS = "https://podcastindex.org/namespace/1.0"
+
+
+def normalize_language(lang: str | None) -> str:
+    if not lang:
+        return ""
+    cleaned = lang.strip().lower().replace("_", "-")
+    if not cleaned:
+        return ""
+    return cleaned.split("-", 1)[0]
+
+
 def extract_duration(item: ET.Element) -> str:
-    dur = item.findtext("{http://www.itunes.com/dtds/podcast-1.0.dtd}duration")
+    dur = item.findtext(f"{{{ITUNES_NS}}}duration")
     if dur is not None and dur.strip():
         return dur.strip()
     for child in item:
@@ -113,7 +126,23 @@ def extract_duration(item: ET.Element) -> str:
     return ""
 
 
-def build_episode_dict(item: ET.Element, feed_url: str, show: str) -> dict | None:
+def extract_transcripts(item: ET.Element) -> list[dict]:
+    transcripts = []
+    for child in item:
+        if child.tag == f"{{{PODCAST_NS}}}transcript" or child.tag.endswith("}transcript"):
+            url = (child.get("url") or "").strip()
+            if not url:
+                continue
+            entry = {"url": url}
+            for attr in ("type", "language", "rel"):
+                val = (child.get(attr) or "").strip()
+                if val:
+                    entry[attr] = val
+            transcripts.append(entry)
+    return transcripts
+
+
+def build_episode_dict(item: ET.Element, feed_url: str, show: str, language: str = "") -> dict | None:
     enclosure = item.find("enclosure")
     if enclosure is None:
         return None
@@ -145,10 +174,12 @@ def build_episode_dict(item: ET.Element, feed_url: str, show: str) -> dict | Non
     ep_id = hashlib.sha1(f"{guid}|{feed_url}".encode("utf-8")).hexdigest()[:10]
     duration = extract_duration(item)
     notes = extract_notes(item)
+    transcripts = extract_transcripts(item)
 
-    return {
+    ep = {
         "id": ep_id,
         "show": show,
+        "language": language,
         "feed_url": feed_url,
         "title": title,
         "pub_date": pub_date_raw,
@@ -161,9 +192,20 @@ def build_episode_dict(item: ET.Element, feed_url: str, show: str) -> dict | Non
         "enclosure_type": enclosure_type,
         "enclosure_length": enclosure_length,
     }
+    if transcripts:
+        ep["transcripts"] = transcripts
+    return ep
 
 
-def parse_feed_episodes(feed_url: str, show_override: str, content: bytes, days: int, per_feed: int, now: datetime.datetime):
+def parse_feed_episodes(
+    feed_url: str,
+    show_override: str,
+    content: bytes,
+    days: int,
+    per_feed: int,
+    now: datetime.datetime,
+    language_override: str = "",
+):
     root = ET.fromstring(content)
     channel = root.find("channel")
     if channel is None:
@@ -174,6 +216,10 @@ def parse_feed_episodes(feed_url: str, show_override: str, content: bytes, days:
         show = (channel.findtext("title") or "").strip()
     if not show:
         show = ""
+
+    language = normalize_language(language_override)
+    if not language and channel is not None:
+        language = normalize_language(channel.findtext("language"))
 
     items = channel.findall("item") if channel is not None else root.findall(".//item")
     cutoff = now - datetime.timedelta(days=days)
@@ -189,7 +235,7 @@ def parse_feed_episodes(feed_url: str, show_override: str, content: bytes, days:
         if any(exc.lower() in title.lower() for exc in KNOWN_EXCLUSIONS):
             continue
 
-        ep_data = build_episode_dict(item, feed_url, show)
+        ep_data = build_episode_dict(item, feed_url, show, language=language)
         if not ep_data:
             continue
 
@@ -246,19 +292,24 @@ def main():
 
     now = datetime.datetime.now(datetime.timezone.utc)
     all_new_episodes = []
+    feed_lang_map = {}
 
     for feed_entry in feeds:
         if isinstance(feed_entry, dict):
             feed_url = feed_entry.get("url", "").strip()
             show_title = feed_entry.get("title", "").strip()
+            feed_lang = normalize_language(feed_entry.get("language", ""))
         elif isinstance(feed_entry, str):
             feed_url = feed_entry.strip()
             show_title = ""
+            feed_lang = ""
         else:
             continue
 
         if not feed_url:
             continue
+        if feed_lang:
+            feed_lang_map[feed_url] = feed_lang
 
         try:
             req = urllib.request.Request(
@@ -268,8 +319,16 @@ def main():
             with urllib.request.urlopen(req, timeout=30) as resp:
                 content = resp.read()
             show, episodes = parse_feed_episodes(
-                feed_url, show_title, content, args.days, args.per_feed, now
+                feed_url,
+                show_title,
+                content,
+                args.days,
+                args.per_feed,
+                now,
+                language_override=feed_lang,
             )
+            if episodes and not feed_lang and episodes[0].get("language"):
+                feed_lang_map[feed_url] = episodes[0]["language"]
             print(f"{show or feed_url}: {len(episodes)} episode(s)")
             all_new_episodes.extend(episodes)
         except Exception as e:
@@ -295,11 +354,16 @@ def main():
     for ep in existing_episodes:
         if ep.get("id") in new_ids:
             continue
+        ep_copy = dict(ep)
+        if not ep_copy.get("language"):
+            inferred = feed_lang_map.get(ep_copy.get("feed_url", ""))
+            if inferred:
+                ep_copy["language"] = inferred
         # Preserve curated classic episodes even if older
-        if ep.get("theme_tag"):
-            kept_old.append(ep)
+        if ep_copy.get("theme_tag"):
+            kept_old.append(ep_copy)
             continue
-        pub_iso = ep.get("published", "")
+        pub_iso = ep_copy.get("published", "")
         if pub_iso:
             try:
                 pub_dt = datetime.datetime.fromisoformat(pub_iso)
@@ -309,14 +373,18 @@ def main():
                     continue
             except Exception:
                 pass
-        kept_old.append(ep)
+        kept_old.append(ep_copy)
 
     merged = all_new_episodes + kept_old
     merged.sort(key=lambda x: x.get("published", ""), reverse=True)
 
-    existing_ids = [ep.get("id") for ep in existing_episodes]
-    merged_ids = [ep.get("id") for ep in merged]
-    if os.path.exists(args.out) and existing_ids == merged_ids:
+    def _signature(eps: list[dict]) -> list[tuple]:
+        return [
+            (ep.get("id"), ep.get("language") or "", ep.get("transcripts") or [])
+            for ep in eps
+        ]
+
+    if os.path.exists(args.out) and _signature(existing_episodes) == _signature(merged):
         print("No changes in candidate episodes; candidates.json remains unchanged.")
         return
 
