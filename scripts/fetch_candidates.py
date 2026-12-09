@@ -55,6 +55,22 @@ ECONTALK_CURATED_TARGETS = {
     "The Death of Reading (with James Marriott)": "普世母题 · 深度阅读退场与信息时代的理性基础",
     "The Case for Sunshine (with Rowan Jacobsen)": "风险判断 · 日晒收益与皮肤癌恐惧的风险分母",
     "The Mattering Instinct (with Rebecca Newberger Goldstein)": "人生母题 · 渴望被当回事的本能与孤独极化",
+    "Gerd Gigerenzer on How to Stay Smart in a Smart World": "经典长青 · 不确定性下的启发式直觉与智能系统边界",
+    "Andy Matuschak on Books and Learning": "经典长青 · 传统非虚构阅读为何留不下记忆与主动检索",
+    "Conversation, Interintellect, and Arcadia (with Anna Gat)": "近期关心 · 对话边界、沙龙结构与共读激活深度表达",
+    "Michael Munger on Desires, Morality, and Self-Interest": "人生母题 · 二阶欲望、能否改写所欲与道德自利之辨",
+    "Dwayne Betts on Ellison, Levi, and Human Suffering": "人生母题 · 极端处境中的尊严仪式与文学见证",
+    "Steven Pinker on Common Knowledge": "普世母题 · 共同知识机制、社会协调与人际误读",
+    "Adam Mastroianni on Peer Review and the Academic Kitchen": "机制核心 · 同行评议失灵与科学知识生产的分母",
+    "Michael Munger on Obedience to the Unenforceable": "普世母题 · 法律之外的不成文规则与社会信任底盘",
+    "Adam Mastroianni on Learning and Mostly Forgetting": "经典长青 · 遗忘常态下大脑真正留下的是什么",
+    "Purpose, Pleasure, and Meaning in a World Without Work": "普世母题 · 后劳动时代的意义、努力与人类活动",
+    "The Invisible Hierarchies that Rule Our World (with Toby Stuart)": "机制核心 · 隐形背书等级如何筛选注意力与机会",
+    "The Power of Nuance: Lessons for Public Health (with Emily Oster)": "风险判断 · 公共卫生沟通中的复杂度与信任分母",
+    "Minimalists and Hoarders (with Michael Easter)": "人生母题 · 极简与囤积背后共同的不确定性焦虑",
+    "David Epstein on Mastery, Specialization, and Range": "经典长青 · 广度通才与过早专精的长期代价",
+    "Leon Kass on Human Flourishing, Living Well, and Aristotle": "人生母题 · 亚里士多德视角下的良好生活与人的兴盛",
+    "How Better Feedback Can Revolutionize Education (with Daisy Christodoulou)": "机制核心 · 有效反馈如何真正推动写作与能力进步",
 }
 
 # Known user exclusions from Obsidian Vault (already listened / in active queue)

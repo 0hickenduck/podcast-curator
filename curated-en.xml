@@ -6,7 +6,87 @@
     <description>Hand-picked English podcast episodes curated from followed feeds. Audio links point to the original publishers.</description>
     <language>en</language>
     <itunes:author>podcast-curator</itunes:author>
-    <lastBuildDate>Mon, 07 Dec 2026 15:56:14 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 12:05:20 +0000</lastBuildDate>
+    <item>
+      <title>EconTalk — The Future of Meat (with Bruce Friedrich)</title>
+      <guid isPermaLink="false">34239a1f-45d7-4b74-9390-78243a378edc</guid>
+      <enclosure url="https://cdn.simplecast.com/media/audio/transcoded/14ea66f7-768f-433c-bff1-0b34ab517bf9/6fdba516-8381-43b0-b29f-59d05512b693/episodes/audio/group/014be1f4-a176-452e-8558-ebbf22599311/group-item/a719ee1f-dbb0-401d-a8e2-28b6943ddd60/128_default_tc.mp3?aid=rss_feed&amp;feed=wgl4xEgL" type="audio/mpeg" length="65988898" />
+      <pubDate>Mon, 7 Dec 2026 11:30:00 +0000</pubDate>
+      <link>https://www.econtalk.org/the-future-of-meat-with-bruce-friedrich/</link>
+      <description>Every year the world sets a new record for meat consumption, and pleading hasn't made a dent. So instead of policing the plate, why not change what's on it? Bruce Friedrich , author of Meat , joins EconTalk's Russ Roberts to discuss alternatives to farm-raised meat. Friedrich lays out the hidden costs of industrial animal farming, from antibiotic resistance to pandemic risk, and makes the case for government support of cultivated meat: real animal meat grown from a few cells. Along the way, they talk about how close cultivated meat is to being cost-competitive, how the business of cutting ice from frozen lakes fought the ice machine, why most plant-based startups misunderstand their job, and why the best bet for the future may be a hybrid burger that's part plant, part animal.</description>
+      <source url="https://feeds.simplecast.com/wgl4xEgL">EconTalk</source>
+      <itunes:duration>01:08:26</itunes:duration>
+    </item>
+    <item>
+      <title>EconTalk — Conversation, Interintellect, and Arcadia (with Anna Gat)</title>
+      <guid isPermaLink="false">22cc45d7-ceba-443e-8fc7-a9f78c1f0aae</guid>
+      <enclosure url="https://cdn.simplecast.com/audio/6fdba516-8381-43b0-b29f-59d05512b693/episodes/9770f7fb-c786-42ca-9388-be927adcf65a/audio/b272b991-58dd-487f-98d1-44390e36f8db/default_tc.mp3?aid=rss_feed&amp;feed=wgl4xEgL" type="audio/mpeg" length="79255829" />
+      <pubDate>Mon, 5 Jan 2026 11:30:00 +0000</pubDate>
+      <link>https://www.econtalk.org/conversation-interintellect-and-arcadia-with-anna-gat/</link>
+      <description>If technology is ruining the art of conversation, maybe it can save it, too. Anna Gat--poet, screenwriter, playwright, and founder of Interintellect--talks with EconTalk's Russ Roberts on how she's reviving the French salon in the digital age. They discuss why authority, moderation, and clear formats make conversation freer, not more constrained. They also explore why one of the greatest of modern plays--Tom Stoppard's Arcadia --is so resonant not only as a live theatrical performance, but also when read aloud, both alone and in a group. They conclude the episode by connecting Arcadia's themes to Gat's mission at Interintellect: Namely, preserving the value of thinking together across generations, disciplines, and worldviews.</description>
+      <source url="https://feeds.simplecast.com/wgl4xEgL">EconTalk</source>
+      <itunes:duration>01:22:15</itunes:duration>
+    </item>
+    <item>
+      <title>EconTalk — Steven Pinker on Common Knowledge</title>
+      <guid isPermaLink="false">9a9104df-b61f-4b99-abc7-670f3077082a</guid>
+      <enclosure url="https://cdn.simplecast.com/audio/6fdba516-8381-43b0-b29f-59d05512b693/episodes/8aed3e82-75f9-4be1-ab32-acac6e4a2b34/audio/a388ccc6-59d5-4851-97b9-ba4412c7b507/default_tc.mp3?aid=rss_feed&amp;feed=wgl4xEgL" type="audio/mpeg" length="80304251" />
+      <pubDate>Mon, 22 Sep 2025 10:30:00 +0000</pubDate>
+      <link>https://www.econtalk.org/steven-pinker-on-common-knowledge/</link>
+      <description>Why are Super Bowl ads so good for launching certain kinds of new products? Why do we all drive on the same side of the road? And why, despite laughing and crying together, do we often misread what others think? According to bestselling author and Harvard psychologist Steven Pinker, it all comes down to common knowledge, or the phenomenon that happens when everyone knows that everyone else knows something. Hear Pinker and EconTalk's Russ Roberts explore the necessary conditions for that knowledge, and how it can be both vital and dangerous to societies, depending on how it's used. They discuss, among other things, game-theory puzzles, how laughter spreads, how totalitarian regimes exploit uncertainty about who knows what (even when they don't), and why we often don't say explicitly what we really mean to say.</description>
+      <source url="https://feeds.simplecast.com/wgl4xEgL">EconTalk</source>
+      <itunes:duration>01:23:20</itunes:duration>
+    </item>
+    <item>
+      <title>EconTalk — Adam Mastroianni on Peer Review and the Academic Kitchen</title>
+      <guid isPermaLink="false">d44389dd-d726-4876-89e7-0e20512f05c8</guid>
+      <enclosure url="https://cdn.simplecast.com/audio/6fdba516-8381-43b0-b29f-59d05512b693/episodes/e991fe3d-9e14-42d4-9285-32c309bdd01c/audio/a7db11dc-9005-4da1-87c4-d4323891cb7b/default_tc.mp3?aid=rss_feed&amp;feed=wgl4xEgL" type="audio/mpeg" length="64228702" />
+      <pubDate>Mon, 13 Feb 2023 11:30:00 +0000</pubDate>
+      <link>https://www.econtalk.org/adam-mastroianni-on-peer-review-and-the-academic-kitchen/</link>
+      <description>Psychologist Adam Mastroianni says peer review has failed. Papers with major errors make it through the process. The ones without errors often fail to replicate. One approach to improve the process is better incentives. But Mastroianni argues that peer review isn't fixable. It's a failed experiment. Listen as he makes the case to EconTalk host Russ Roberts for a new approach to science and academic research.</description>
+      <source url="https://feeds.simplecast.com/wgl4xEgL">EconTalk</source>
+      <itunes:duration>01:06:38</itunes:duration>
+    </item>
+    <item>
+      <title>EconTalk — Gerd Gigerenzer on How to Stay Smart in a Smart World</title>
+      <guid isPermaLink="false">d4c96ae7-4bc6-427a-b4b2-f03a3f24e6d9</guid>
+      <enclosure url="https://cdn.simplecast.com/audio/6fdba516-8381-43b0-b29f-59d05512b693/episodes/8ac57e19-21e9-45f1-be27-944c4f30e1ac/audio/34cdec00-1270-429e-9361-8e2a1d931e0b/default_tc.mp3?aid=rss_feed&amp;feed=wgl4xEgL" type="audio/mpeg" length="66033678" />
+      <pubDate>Mon, 1 Aug 2022 10:30:00 +0000</pubDate>
+      <link>https://www.econtalk.org/gerd-gigerenzer-on-how-to-stay-smart-in-a-smart-world/</link>
+      <description>IBM's super-computer Watson was a runaway success on Jeopardy! But it wasn't nearly as good at diagnosing cancer. This came as no surprise to Max Planck Institute psychologist Gerd Gigerenzer, who argues that when it comes to life-and-death decisions, we'll always need real, not artificial, brains. Listen as the author of How to Stay Smart in a Smart World tells EconTalk host Russ Roberts why computers aren't nearly as smart as we think. But, Gigerenzer says, human beings need to get smarter in order to avoid being manipulated by people who use AI for their own ends.</description>
+      <source url="https://feeds.simplecast.com/wgl4xEgL">EconTalk</source>
+      <itunes:duration>01:08:32</itunes:duration>
+    </item>
+    <item>
+      <title>EconTalk — Dwayne Betts on Ellison, Levi, and Human Suffering</title>
+      <guid isPermaLink="false">856c3bd7-d7eb-444f-b261-d079b03e43fe</guid>
+      <enclosure url="https://cdn.simplecast.com/audio/6fdba516-8381-43b0-b29f-59d05512b693/episodes/ad080f49-207d-4e01-a969-d0d61ffc6a1b/audio/e3023bd2-7c95-4b58-bf5f-aa3b95acead1/default_tc.mp3?aid=rss_feed&amp;feed=wgl4xEgL" type="audio/mpeg" length="80551487" />
+      <pubDate>Mon, 2 May 2022 10:30:00 +0000</pubDate>
+      <link>https://www.econtalk.org/dwayne-betts-on-ellison-levi-and-human-suffering/</link>
+      <description>In his memoir of his time in Auschwitz, Primo Levi describes Jewish prisoners bathing in freezing water without soap--not because they thought it would make them cleaner, but because it helped them hold on to their dignity. For poet and author Dwayne Betts, Levi's description of his fellow inmates' suffering, much like the novelist Ralph Ellison's portrayal of early twentieth-century black life in America, is much more than bearing witness to the darkest impulses of mankind. Rather, Betts tells EconTalk host Russ Roberts, both authors' writing turns experiences of inhumanity into lessons on what it means to be a human being.</description>
+      <source url="https://feeds.simplecast.com/wgl4xEgL">EconTalk</source>
+      <itunes:duration>01:23:39</itunes:duration>
+    </item>
+    <item>
+      <title>EconTalk — Michael Munger on Desires, Morality, and Self-Interest</title>
+      <guid isPermaLink="false">08bb5750-4253-47c0-95bf-4c90acc27fcc</guid>
+      <enclosure url="https://cdn.simplecast.com/audio/6fdba516-8381-43b0-b29f-59d05512b693/episodes/ac3b82bc-aa5d-4325-993f-4722a02080d3/audio/6ec2df14-372e-44d1-8242-9dd1e38d4ac3/default_tc.mp3?aid=rss_feed&amp;feed=wgl4xEgL" type="audio/mpeg" length="71517721" />
+      <pubDate>Mon, 1 Mar 2021 11:30:00 +0000</pubDate>
+      <link>https://www.econtalk.org/michael-munger-on-desires-morality-and-self-interest/</link>
+      <description>Economist and author Michael Munger of Duke University talks about human wants and desires with EconTalk host Russ Roberts. Human beings have desires about our desires. Can we change what we want? And how should economists and normal human beings think about doing the right thing, what we often call morality? Is acting morally self-interested behavior or is it possible to act selflessly?</description>
+      <source url="https://feeds.simplecast.com/wgl4xEgL">EconTalk</source>
+      <itunes:duration>01:14:15</itunes:duration>
+    </item>
+    <item>
+      <title>EconTalk — Andy Matuschak on Books and Learning</title>
+      <guid isPermaLink="false">http://files.libertyfund.org/econtalk/y2019/Matuschaklearning.mp3</guid>
+      <enclosure url="https://cdn.simplecast.com/audio/6fdba5/6fdba516-8381-43b0-b29f-59d05512b693/0bc57997-249f-498a-9488-794afedb6457/matuschaklearning_tc.mp3?aid=rss_feed&amp;feed=wgl4xEgL" type="audio/mpeg" length="31919194" />
+      <pubDate>Mon, 5 Aug 2019 06:30:00 +0000</pubDate>
+      <link>https://www.econtalk.org/andy-matuschak-on-books-and-learning/</link>
+      <description>Software Engineer Andy Matuschak talks about his essay "Why Books Don't Work" with EconTalk host Russ Roberts. Matuschak argues that most books rely on transmissionism, the idea that an author can share an idea in print and the reader will absorb it. And yet after reading a non-fiction book, most readers will struggle to remember any of the ideas in the book. Matuschak argues for a different approach to transmitting ideas via the web including different ways that authors or teachers can test for understanding that will increase the chances of retention and mastery of complex ideas.</description>
+      <source url="https://feeds.simplecast.com/wgl4xEgL">EconTalk</source>
+      <itunes:duration>01:06:26</itunes:duration>
+    </item>
     <item>
       <title>EconTalk — The Death of Reading (with James Marriott)</title>
       <guid isPermaLink="false">89923c11-f90e-40e2-b48e-037f60b2da12</guid>
