@@ -6,7 +6,97 @@
     <description>Hand-picked English podcast episodes curated from followed feeds. Audio links point to the original publishers.</description>
     <language>en</language>
     <itunes:author>podcast-curator</itunes:author>
-    <lastBuildDate>Wed, 09 Dec 2026 12:05:20 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 13 Dec 2026 12:03:02 +0000</lastBuildDate>
+    <item>
+      <title>EconTalk — The Invisible Hierarchies that Rule Our World (with Toby Stuart)</title>
+      <guid isPermaLink="false">772c4e2f-bb2b-472a-927b-f03ac835c050</guid>
+      <enclosure url="https://cdn.simplecast.com/audio/6fdba516-8381-43b0-b29f-59d05512b693/episodes/152bea2f-eb58-4550-8359-457f664305d9/audio/bf4f41cb-a02a-495f-bb7e-be3a1c3f67fc/default_tc.mp3?aid=rss_feed&amp;feed=wgl4xEgL" type="audio/mpeg" length="70635502" />
+      <pubDate>Mon, 6 Oct 2025 10:30:00 +0000</pubDate>
+      <link>https://www.econtalk.org/the-invisible-hierarchies-that-rule-our-world-with-toby-stuart/</link>
+      <description>Status isn't fixed; it's transferred and "bestowed," shaping who gets resources, attention, and opportunity. So argues author Toby Stuart of UC Berkeley in his book, Anointed . He and EconTalk's Russ Roberts explore why hierarchies persist--reducing conflict, allocating scarce resources, and curating our overwhelming choices--and how endorsements, blurbs, and brands quietly steer our judgments, from bookstores to wine shops and art galleries. At the end, Stuart reflects on imposter syndrome and how thinking deeply about the anointed changed how he sees success.</description>
+      <source url="https://feeds.simplecast.com/wgl4xEgL">EconTalk</source>
+      <itunes:duration>01:13:15</itunes:duration>
+    </item>
+    <item>
+      <title>EconTalk — How Better Feedback Can Revolutionize Education (with Daisy Christodoulou)</title>
+      <guid isPermaLink="false">994b9a71-d9bf-431f-8a5b-fad8e7e91e6a</guid>
+      <enclosure url="https://cdn.simplecast.com/audio/6fdba516-8381-43b0-b29f-59d05512b693/episodes/e2dcb288-f0fe-4bf1-a75e-d627276cd47d/audio/57383d85-c65f-4f99-82f1-9def5386edaf/default_tc.mp3?aid=rss_feed&amp;feed=wgl4xEgL" type="audio/mpeg" length="84337389" />
+      <pubDate>Mon, 17 Mar 2025 10:30:00 +0000</pubDate>
+      <link>https://www.econtalk.org/how-better-feedback-can-revolutionize-education-with-daisy-christodoulou/</link>
+      <description>Feedback on exams and papers--grades and comments--should be more than an assessment. It should point the way to improvement. So argues educational consultant Daisy Christodoulou, emphasizing that actionable feedback has to be more than comments scribbled in the margins of a paper or at its end. Listen as she speaks with EconTalk's Russ Roberts about a new model for enabling educational improvement, with implications for learning to get better at writing and just about everything.</description>
+      <source url="https://feeds.simplecast.com/wgl4xEgL">EconTalk</source>
+      <itunes:duration>01:27:32</itunes:duration>
+    </item>
+    <item>
+      <title>EconTalk — Minimalists and Hoarders (with Michael Easter)</title>
+      <guid isPermaLink="false">d166c729-a0bf-4fc5-919c-aafc6277a446</guid>
+      <enclosure url="https://cdn.simplecast.com/audio/6fdba516-8381-43b0-b29f-59d05512b693/episodes/093583ee-e0e5-4869-a950-c9e715e0cfd6/audio/0b7f7f32-6247-4f19-8589-a28571c83291/default_tc.mp3?aid=rss_feed&amp;feed=wgl4xEgL" type="audio/mpeg" length="53172248" />
+      <pubDate>Mon, 10 Feb 2025 11:30:00 +0000</pubDate>
+      <link>https://www.econtalk.org/minimalists-and-hoarders-with-michael-easter/</link>
+      <description>Why do we buy stuff we don't need? Maybe for the same reason that some people can't stand stuff at all. Listen as author Michael Easter speaks with EconTalk's Russ Roberts about how two seemingly opposed approaches to our possessions--minimalism and hoarding--may stem from the same impulse to cope with uncertainty. They also discuss the downsides of minimalism and how to figure out whether we're really buying the right things.</description>
+      <source url="https://feeds.simplecast.com/wgl4xEgL">EconTalk</source>
+      <itunes:duration>00:55:05</itunes:duration>
+    </item>
+    <item>
+      <title>EconTalk — The Power of Nuance: Lessons for Public Health (with Emily Oster)</title>
+      <guid isPermaLink="false">0a8e3d73-e604-4b0e-832c-bb5e42c05adb</guid>
+      <enclosure url="https://cdn.simplecast.com/audio/6fdba516-8381-43b0-b29f-59d05512b693/episodes/c027b20c-216f-463c-b84a-424290708199/audio/a44e4ed9-673b-4d75-9140-b499b2ac8c13/default_tc.mp3?aid=rss_feed&amp;feed=wgl4xEgL" type="audio/mpeg" length="54299165" />
+      <pubDate>Mon, 30 Dec 2024 11:30:00 +0000</pubDate>
+      <link>https://www.econtalk.org/the-power-of-nuance-lessons-for-public-health-with-emily-oster/</link>
+      <description>Public health officials should tell the truth, even when it's complicated. Even when some people might misunderstand. Otherwise, says economist Emily Oster of Brown University, the public will come to distrust the people we need to trust if we are to make good decisions both personally and publicly. Listen as Oster talks with EconTalk host Russ Roberts about vaccines, fluoride, raw milk, and the lessons learned and yet-to-be learned from the Covid pandemic.</description>
+      <source url="https://feeds.simplecast.com/wgl4xEgL">EconTalk</source>
+      <itunes:duration>00:56:16</itunes:duration>
+    </item>
+    <item>
+      <title>EconTalk — Purpose, Pleasure, and Meaning in a World Without Work (with Nicholas Bostrom)</title>
+      <guid isPermaLink="false">80cca1d7-0b57-4b14-92f9-59958f1f1507</guid>
+      <enclosure url="https://cdn.simplecast.com/audio/6fdba516-8381-43b0-b29f-59d05512b693/episodes/cc804318-aa6c-4aae-95e8-b20083f2c5a6/audio/739a75cd-33fa-41ea-9ae1-1ef97416e990/default_tc.mp3?aid=rss_feed&amp;feed=wgl4xEgL" type="audio/mpeg" length="73737871" />
+      <pubDate>Mon, 20 May 2024 10:30:00 +0000</pubDate>
+      <link>https://www.econtalk.org/purpose-pleasure-and-meaning-in-a-world-without-work-with-nicholas-bostrom/</link>
+      <description>If you didn't have to work to enjoy material abundance, would you do it anyway? If an algorithm or a pill could achieve better results, would you bother shopping or going to the gym? These are the kinds of questions we'll need to ask ourselves if AI makes all human labor and other traditional ways of spending time obsolete. Oxford philosopher Nicholas Bostrom, author of Deep Utopia , is downright bullish about our ability, not only to adjust to a life stripped of labor, but to thrive. Listen as Bostrom explains to EconTalk's Russ Roberts what pleasure and leisure might look like in a world without struggle or pain, and why art and religion may come out still standing, or even become more necessary. Finally, they speak about how AI might free us up to be the best people we can be.</description>
+      <source url="https://feeds.simplecast.com/wgl4xEgL">EconTalk</source>
+      <itunes:duration>01:16:32</itunes:duration>
+    </item>
+    <item>
+      <title>EconTalk — Adam Mastroianni on Learning and Mostly Forgetting</title>
+      <guid isPermaLink="false">9133e57a-4eba-465d-a733-1035dcb17e1a</guid>
+      <enclosure url="https://cdn.simplecast.com/audio/6fdba516-8381-43b0-b29f-59d05512b693/episodes/fc303347-e7f4-4e17-9864-884188015e88/audio/892acbbe-0c43-4361-b70c-210cc14e9ba2/default_tc.mp3?aid=rss_feed&amp;feed=wgl4xEgL" type="audio/mpeg" length="72784595" />
+      <pubDate>Mon, 9 Oct 2023 10:30:00 +0000</pubDate>
+      <link>https://www.econtalk.org/adam-mastroianni-on-learning-and-mostly-forgetting/</link>
+      <description>How much do we remember of what we learn in school or from conversation? Psychologist Adam Mastroianni says: from little to nothing much. What do our brains retain? Mastroianni argues that often it's a mix of emotions, meanings, and values that end up shaping who we are, what Mastroianni calls "vibes." Listen as he and EconTalk's Russ Roberts discuss the role of vibes in knowledge acquisition and the implications for how we teach, learn, and speak to those around us.</description>
+      <source url="https://feeds.simplecast.com/wgl4xEgL">EconTalk</source>
+      <itunes:duration>01:15:32</itunes:duration>
+    </item>
+    <item>
+      <title>EconTalk — Michael Munger on Obedience to the Unenforceable</title>
+      <guid isPermaLink="false">202a78bd-66d1-41cd-a7bc-e940e2ac6622</guid>
+      <enclosure url="https://cdn.simplecast.com/audio/6fdba516-8381-43b0-b29f-59d05512b693/episodes/64aca0ff-7276-4c1c-8fd4-c153efbe492e/audio/0d565eb8-6d4d-488a-a964-03d6aa29da18/default_tc.mp3?aid=rss_feed&amp;feed=wgl4xEgL" type="audio/mpeg" length="68081745" />
+      <pubDate>Mon, 19 Jun 2023 10:30:00 +0000</pubDate>
+      <link>https://www.econtalk.org/michael-munger-on-obedience-to-the-unenforceable/</link>
+      <description>Civilization and the pleasantness of everyday life depend on unwritten rules. Early in the 20th century, an English mathematician and government official, Lord Moulton, described complying with these rules as "obedience to the unenforceable"--the area of personal choice that falls between illegal acts and complete freedom. Listen as economist Michael Munger talks with EconTalk's Russ Roberts about the power and challenge of the unenforceable.</description>
+      <source url="https://feeds.simplecast.com/wgl4xEgL">EconTalk</source>
+      <itunes:duration>01:10:38</itunes:duration>
+    </item>
+    <item>
+      <title>EconTalk — Leon Kass on Human Flourishing, Living Well, and Aristotle</title>
+      <guid isPermaLink="false">350aa043-7f5e-4ad5-8946-be17adfddc70</guid>
+      <enclosure url="https://cdn.simplecast.com/audio/6fdba516-8381-43b0-b29f-59d05512b693/episodes/11d01f9f-dcc8-4c01-87dd-6b4b08de0d64/audio/47d55cd8-6c7c-4105-8d4f-2fb4d3312f83/default_tc.mp3?aid=rss_feed&amp;feed=wgl4xEgL" type="audio/mpeg" length="73213804" />
+      <pubDate>Mon, 8 Mar 2021 11:30:00 +0000</pubDate>
+      <link>https://www.econtalk.org/leon-kass-on-human-flourishing-living-well-and-aristotle/</link>
+      <description>Leon Kass, long-time teacher of classic works at the University of Chicago and now Dean of Faculty at Shalem College in Jerusalem, talks about human flourishing with EconTalk host Russ Roberts. Drawing on an essay from his book, Leading a Worthy Life , Kass gives a broad overview of Aristotle's ideas on how to live. This episode also discusses the listeners' votes for their Top 10 EconTalk podcast episodes for 2020.</description>
+      <source url="https://feeds.simplecast.com/wgl4xEgL">EconTalk</source>
+      <itunes:duration>01:16:01</itunes:duration>
+    </item>
+    <item>
+      <title>EconTalk — David Epstein on Mastery, Specialization, and Range</title>
+      <guid isPermaLink="false">http://files.libertyfund.org/econtalk/y2019/EpsteinDmastery.mp3</guid>
+      <enclosure url="https://cdn.simplecast.com/audio/6fdba5/6fdba516-8381-43b0-b29f-59d05512b693/c960e92f-1a02-4a9b-bf3e-990dea0790a5/epsteindmastery_tc.mp3?aid=rss_feed&amp;feed=wgl4xEgL" type="audio/mpeg" length="48938716" />
+      <pubDate>Mon, 27 May 2019 06:30:00 +0000</pubDate>
+      <link>https://www.econtalk.org/david-epstein-on-mastery-specialization-and-range/</link>
+      <description>Journalist and author David Epstein talks about his book Range with EconTalk host Russ Roberts. Epstein explores the costs of specialization and the value of breadth in helping to create mastery in our careers and in life. What are the best backgrounds for solving problems? Can mastery be achieved without specialization at a young age? What experiences and knowledge best prepare people to cope with unexpected situations? This is a wide-ranging conversation that includes discussion of chess, the Challenger tragedy, sports, farming in obscure Soviet provinces after the revolution, the Flynn effect and why firefighters sometimes fail to outrun forest fires.</description>
+      <source url="https://feeds.simplecast.com/wgl4xEgL">EconTalk</source>
+      <itunes:duration>01:41:54</itunes:duration>
+    </item>
     <item>
       <title>EconTalk — The Future of Meat (with Bruce Friedrich)</title>
       <guid isPermaLink="false">34239a1f-45d7-4b74-9390-78243a378edc</guid>
