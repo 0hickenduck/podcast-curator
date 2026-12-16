@@ -6,7 +6,87 @@
     <description>Hand-picked English podcast episodes curated from followed feeds. Audio links point to the original publishers.</description>
     <language>en</language>
     <itunes:author>podcast-curator</itunes:author>
-    <lastBuildDate>Sun, 13 Dec 2026 12:03:02 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 12:03:59 +0000</lastBuildDate>
+    <item>
+      <title>EconTalk — Desire, AI, and the Future of Work (with Adam Mastroianni)</title>
+      <guid isPermaLink="false">2f264807-c912-4f4d-8d8f-dbc7eca66bb9</guid>
+      <enclosure url="https://cdn.simplecast.com/media/audio/transcoded/14ea66f7-768f-433c-bff1-0b34ab517bf9/6fdba516-8381-43b0-b29f-59d05512b693/episodes/audio/group/d8f4f03f-bb74-4a53-bf87-45f1e08c84f8/group-item/200ceadb-3335-4b7f-9abd-95814065e8fc/128_default_tc.mp3?aid=rss_feed&amp;feed=wgl4xEgL" type="audio/mpeg" length="62892800" />
+      <pubDate>Mon, 14 Dec 2026 18:24:21 +0000</pubDate>
+      <link>https://www.econtalk.org/desire-ai-and-the-future-of-work-with-adam-mastroianni/</link>
+      <description>If machines keep doing our jobs, why hasn't unemployment risen since the Industrial Revolution? Psychologist Adam Mastroianni joins EconTalk's Russ Roberts to argue that the lump of labor fallacy is really a finite desires fallacy. Like the mouse in If You Give a Mouse a Cookie , we can't imagine the wants we'll discover once today's are satisfied, so the list of jobs never shrinks. Mastroianni says the claim that AI makes this time different deserves a steep discount. Humans are fabulists, and we can mistake a vivid imagination for evidence. Along the way, they touch on radiologists who were supposed to be obsolete, Mike Tyson's search for love, and a pill that would kill your appetite for Amazon packages. Maybe as long as we're never satisfied, we'll never be obsolete.</description>
+      <source url="https://feeds.simplecast.com/wgl4xEgL">EconTalk</source>
+      <itunes:duration>01:05:12</itunes:duration>
+    </item>
+    <item>
+      <title>EconTalk — Seiko, Swatch, and the Swiss Watch Industry (with Aled Maclean-Jones)</title>
+      <guid isPermaLink="false">7433d212-911a-4abd-b058-4943b6bbb44e</guid>
+      <enclosure url="https://cdn.simplecast.com/audio/6fdba516-8381-43b0-b29f-59d05512b693/episodes/c4ae9090-863f-463f-9386-6fb349fd06b8/audio/87b3e0d4-688b-4d80-bef6-0f3210fe72c4/default_tc.mp3?aid=rss_feed&amp;feed=wgl4xEgL" type="audio/mpeg" length="59328877" />
+      <pubDate>Mon, 16 Feb 2026 11:30:00 +0000</pubDate>
+      <link>https://www.econtalk.org/seiko-swatch-and-the-swiss-watch-industry-with-aled-maclean-jones/</link>
+      <description>How did an industry survive a technology that should have made it obsolete? Aled Maclean-Jones explains to EconTalk's Russ Roberts how Japanese quartz watches nearly wiped out Swiss watchmaking with cheaper, more accurate alternatives--and how the Swiss redefined the value of a watch to recover market dominance. Maclean-Jones discusses the Japanese innovations that led to the Swiss industry's collapse; the brilliant decision by a pair of Swiss mavericks to change the narrative around mechanical watches; and the consolidation and standardization of Swiss watchmaking undertaken by Swatch founder Nicolas Hayek.</description>
+      <source url="https://feeds.simplecast.com/wgl4xEgL">EconTalk</source>
+      <itunes:duration>01:01:29</itunes:duration>
+    </item>
+    <item>
+      <title>EconTalk — How to Walk the World (with Chris Arnade)</title>
+      <guid isPermaLink="false">a4b4b25b-d7d1-42cb-b029-eb2bf3373d12</guid>
+      <enclosure url="https://cdn.simplecast.com/audio/6fdba516-8381-43b0-b29f-59d05512b693/episodes/2c521946-61dd-44b3-8f6d-6e03f35b1cc0/audio/8f0129e6-ba88-4df7-924e-f6650049f110/default_tc.mp3?aid=rss_feed&amp;feed=wgl4xEgL" type="audio/mpeg" length="71945783" />
+      <pubDate>Mon, 14 Jul 2025 10:30:00 +0000</pubDate>
+      <link>https://www.econtalk.org/how-to-walk-the-world-with-chris-arnade/</link>
+      <description>Skip the Mona Lisa when you visit Paris. Don't tour the Coliseum in Rome. Walk, don’t hurry. Chris Arnade speaks with EconTalk's Russ Roberts about a different way to travel. Listen as Arnade shares what he learned from Istanbul's small community mosques and how Avignon's Congolese-neighborhood cathedrals provided moving moments of spirituality. He also explains why Japan and Vietnam's emphasis on community lends itself to more happiness than America's "me-focused" approach, and what gear he carries--and leaves behind--for his extremely long walks through the world. Finally, he offers suggestions for choosing places to eat on the road that can elevate meals into meaningful experiences. This is a thoughtful conversational journey about veering off the beaten path to find home in surprising places.</description>
+      <source url="https://feeds.simplecast.com/wgl4xEgL">EconTalk</source>
+      <itunes:duration>01:14:38</itunes:duration>
+    </item>
+    <item>
+      <title>EconTalk — Inside the Mysterious World of Credit Cards (with Patrick McKenzie)</title>
+      <guid isPermaLink="false">47c1767d-1360-40a4-8803-15f784deeabc</guid>
+      <enclosure url="https://cdn.simplecast.com/audio/6fdba516-8381-43b0-b29f-59d05512b693/episodes/d85a2cc7-f252-4e54-b131-5315fdf3adcb/audio/4fda50f2-a01e-446c-abe5-a58dcf4c51ad/default_tc.mp3?aid=rss_feed&amp;feed=wgl4xEgL" type="audio/mpeg" length="72519249" />
+      <pubDate>Mon, 19 May 2025 10:30:00 +0000</pubDate>
+      <link>https://www.econtalk.org/inside-the-mysterious-world-of-credit-cards-with-patrick-mckenzie/</link>
+      <description>Patrick McKenzie explains to EconTalk's Russ Roberts how credit cards work, who makes money from them and how, and gives his take on whether cash customers and debit card users subsidize the users of credit cards with reward programs.</description>
+      <source url="https://feeds.simplecast.com/wgl4xEgL">EconTalk</source>
+      <itunes:duration>01:15:14</itunes:duration>
+    </item>
+    <item>
+      <title>EconTalk — Michael Easter on Excess, Moderation, and the Scarcity Brain</title>
+      <guid isPermaLink="false">adf5dad8-60ca-4542-a5a7-01120f830cb7</guid>
+      <enclosure url="https://cdn.simplecast.com/audio/6fdba516-8381-43b0-b29f-59d05512b693/episodes/c27bbb27-309c-417d-a864-c65332b42a02/audio/9c884a2a-ec87-423a-9da5-8f5d838bbc09/default_tc.mp3?aid=rss_feed&amp;feed=wgl4xEgL" type="audio/mpeg" length="65627890" />
+      <pubDate>Mon, 30 Oct 2023 10:30:00 +0000</pubDate>
+      <link>https://www.econtalk.org/michael-easter-on-excess-moderation-and-the-scarcity-brain/</link>
+      <description>Slot machines, social media, and potato chips: we humans seem to find a lot of things hard to consume in moderation. Why does "enough" seem so much harder to say than "more?" Listen as Michael Easter discusses these questions and his book, The Scarcity Brain , with EconTalk's Russ Roberts. Easter shares ways that our awareness of how our brain works can help us reclaim balance--in our diets, our money, our emotions, and how we spend our time.</description>
+      <source url="https://feeds.simplecast.com/wgl4xEgL">EconTalk</source>
+      <itunes:duration>01:08:05</itunes:duration>
+    </item>
+    <item>
+      <title>EconTalk — Robert Sapolsky on Determinism, Free Will, and Responsibility</title>
+      <guid isPermaLink="false">356d989f-6745-45f2-8c28-c03261031a79</guid>
+      <enclosure url="https://cdn.simplecast.com/audio/6fdba516-8381-43b0-b29f-59d05512b693/episodes/187dbb1c-f317-44d1-aedc-d709f4ab3a1e/audio/00cc3a05-515c-4e45-923a-b22a08f93cfd/default_tc.mp3?aid=rss_feed&amp;feed=wgl4xEgL" type="audio/mpeg" length="71053413" />
+      <pubDate>Mon, 23 Oct 2023 10:30:00 +0000</pubDate>
+      <link>https://www.econtalk.org/robert-sapolsky-on-determinism-free-will-and-responsibility/</link>
+      <description>Your mother's socio-economic status at the time of your birth. Whether your ancestors raised crops or led camels through the desert. The smell of the room you're in when you're making a decision--all of these things, says neuroscientist Robert Sapolsky, combine to affect your behavior, as well as everything in between. And if you're wondering where free will fits in, Sapolsky says, it doesn't: If we're all the sum of our biology and environments over which we had no control, it makes no sense to hold us accountable for anything that we do. In a conversation that's equal parts fascinating and frightening, Sapolsky and EconTalk's Russ Roberts discuss the science and philosophy behind determinism. They explore what this argument, taken to its logical conclusion, means for our social and legal systems, and the challenge of how to live if free will is an illusion.</description>
+      <source url="https://feeds.simplecast.com/wgl4xEgL">EconTalk</source>
+      <itunes:duration>01:13:44</itunes:duration>
+    </item>
+    <item>
+      <title>EconTalk — Dana Gioia on Poetry, Death and Mortality</title>
+      <guid isPermaLink="false">ee79b1e5-2734-4b57-8acd-fc45d3b3a04b</guid>
+      <enclosure url="https://cdn.simplecast.com/audio/6fdba516-8381-43b0-b29f-59d05512b693/episodes/7c1d7db6-a3f0-4d53-8073-eae41daa3c79/audio/99d915d6-1ab2-4ea1-a7d8-0f738914f860/default_tc.mp3?aid=rss_feed&amp;feed=wgl4xEgL" type="audio/mpeg" length="56447059" />
+      <pubDate>Mon, 17 Apr 2023 10:30:00 +0000</pubDate>
+      <link>https://www.econtalk.org/dana-gioia-on-poetry-death-and-mortality/</link>
+      <description>When he was a child, poet Dana Gioia's mother would come home from a long day of work and recite poems while she cleaned. It was a way, he realized later, for her to express the feelings she didn't want to describe directly, and to vent her sorrows without burdening her son. This, he believes, is what makes poetry so compelling: It's the secret language of emotions, a bit of magic that gets us through the day. Listen as Gioia speaks with EconTalk's Russ Roberts about poems, mortality, and loved ones who died too young. Gioia also explains the fundamental role of allusions in poems, and how--if they’re really good--they have the power to summon the dead.</description>
+      <source url="https://feeds.simplecast.com/wgl4xEgL">EconTalk</source>
+      <itunes:duration>00:58:31</itunes:duration>
+    </item>
+    <item>
+      <title>EconTalk — Paul Bloom on Happiness, Suffering, and the Sweet Spot</title>
+      <guid isPermaLink="false">9e50699e-94f1-4a85-87b2-67e118de3dd3</guid>
+      <enclosure url="https://cdn.simplecast.com/audio/6fdba516-8381-43b0-b29f-59d05512b693/episodes/0fd17aac-ae4a-4e0e-a472-beff4fb9b806/audio/89fe2ced-b364-4f3d-975e-5246e5495a6e/default_tc.mp3?aid=rss_feed&amp;feed=wgl4xEgL" type="audio/mpeg" length="33250561" />
+      <pubDate>Mon, 25 Oct 2021 10:30:00 +0000</pubDate>
+      <link>https://www.econtalk.org/paul-bloom-on-happiness-suffering-and-the-sweet-spot/</link>
+      <description>Author and psychologist Paul Bloom of the University of Toronto talks about his book, The Sweet Spot , with EconTalk host Russ Roberts. Bloom argues that suffering is underrated--suffering is part of happiness and meaning. This is a wide-ranging discussion of popular culture, religion, and what we hope to get out of life.</description>
+      <source url="https://feeds.simplecast.com/wgl4xEgL">EconTalk</source>
+      <itunes:duration>01:09:03</itunes:duration>
+    </item>
     <item>
       <title>EconTalk — The Invisible Hierarchies that Rule Our World (with Toby Stuart)</title>
       <guid isPermaLink="false">772c4e2f-bb2b-472a-927b-f03ac835c050</guid>

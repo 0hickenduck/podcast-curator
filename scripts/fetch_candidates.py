@@ -71,6 +71,22 @@ ECONTALK_CURATED_TARGETS = {
     "David Epstein on Mastery, Specialization, and Range": "经典长青 · 广度通才与过早专精的长期代价",
     "Leon Kass on Human Flourishing, Living Well, and Aristotle": "人生母题 · 亚里士多德视角下的良好生活与人的兴盛",
     "How Better Feedback Can Revolutionize Education (with Daisy Christodoulou)": "机制核心 · 有效反馈如何真正推动写作与能力进步",
+    "Paul Bloom on Happiness, Suffering, and the Sweet Spot": "经典长青 · 主动承受的苦难为何是意义与满足的一部分",
+    "Robert Sapolsky on Determinism, Free Will, and Responsibility": "经典长青 · 神经生物学决定论对自由意志与责任的极限拷问",
+    "How to Walk the World (with Chris Arnade)": "近期关心 · 徒步观察城市日常、日本与社区纽带的一手纪实",
+    "Michael Easter on Excess, Moderation, and the Scarcity Brain": "人生母题 · 稀缺循环机制与为何“够了”比“更多”难得多",
+    "Dana Gioia on Poetry, Death and Mortality": "人生母题 · 诗歌如何安放难以直说的情绪与面对死亡",
+    "Inside the Mysterious World of Credit Cards (with Patrick McKenzie)": "机制核心 · 信用卡清结算与返现补贴背后的真实运转逻辑",
+    "Seiko, Swatch, and the Swiss Watch Industry (with Aled Maclean-Jones)": "机制核心 · 日本石英革命冲击下瑞士制表业如何重写价值定义",
+    "The Past and Present of Privacy and Public Life (with Tiffany Jenkins)": "普世母题 · 隐私边界演变与既爱倾诉又怕监视的现代悖论",
+    "Fixing Sick Cities (with Alain Bertaud)": "机制核心 · 单一住宅分区如何窒息城市活力与自发秩序",
+    "How We Tamed Ourselves and Invented Good and Evil (with Hanno Sauer)": "普世母题 · 人类道德规范与善恶观念的演化分母",
+    "The Economics of Scarcity and the UNC-Duke Basketball Game (with Michael Munger)": "机制核心 · 非价格配给下的排队、规则与稀缺经济学",
+    "How Did America Build the Arsenal of Democracy? (with Brian Potter)": "经典长青 · 二战制造业奇迹背后的工程与产能组织分母",
+    "Ian Leslie on Conflicted": "近期关心 · 建设性分歧为何是深度合作与思考的必要条件",
+    "Monica Guzman on Curiosity and Conversation in Contentious Times": "近期关心 · 分裂时代里用好奇心穿透立场对立的对话方法",
+    "Erik Hoel on Consciousness, Free Will, and the Limits of Science": "人生母题 · 主观体验与客观科学测量之间的意识鸿沟",
+    "The Wonder of the Emergent Mind (with Gaurav Suri)": "经典长青 · 神经网络如何涌现出习惯、直觉与人类心智",
 }
 
 # Known user exclusions from Obsidian Vault (already listened / in active queue)
