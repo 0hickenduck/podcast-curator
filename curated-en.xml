@@ -6,7 +6,97 @@
     <description>Hand-picked English podcast episodes curated from followed feeds. Audio links point to the original publishers.</description>
     <language>en</language>
     <itunes:author>podcast-curator</itunes:author>
-    <lastBuildDate>Wed, 16 Dec 2026 12:03:59 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 12:03:02 +0000</lastBuildDate>
+    <item>
+      <title>EconTalk — The Economics of Scarcity and the UNC-Duke Basketball Game (with Michael Munger)</title>
+      <guid isPermaLink="false">84039269-3e8f-4e23-8656-b29cebc0587b</guid>
+      <enclosure url="https://cdn.simplecast.com/media/audio/transcoded/14ea66f7-768f-433c-bff1-0b34ab517bf9/6fdba516-8381-43b0-b29f-59d05512b693/episodes/audio/group/00a3caa4-7838-44bc-99e4-9cbd85b22b93/group-item/dd075b98-8ff7-4e77-b3b4-54fea1ad1e04/128_default_tc.mp3?aid=rss_feed&amp;feed=wgl4xEgL" type="audio/mpeg" length="63798126" />
+      <pubDate>Mon, 16 Mar 2026 10:30:00 +0000</pubDate>
+      <link>https://www.econtalk.org/the-economics-of-scarcity-and-the-unc-duke-basketball-game-with-michael-munger/</link>
+      <description>Duke University leaves millions of dollars on the table every year by giving away free tickets to the most sought-after game in college basketball. The bizarre ticket allocation system includes weeks of camping in tents, a 58-question trivia exam, border guards with air horns at 3 AM, and a 50-page student-written constitution with its own appeals court. In this special 20th-anniversary episode, EconTalk's Russ Roberts and returning favorite Michael Munger (appearance #51!) use the legendary Duke-UNC rivalry to explore the fundamental economics question: how do you deal with a world when there isn't enough of something to go around? Along the way, they ask why a university that squeezes students on every other margin, might deliberately forgo a fortune on ticket sales. The answer has everything to do with community, belonging, and the same psychology that bonds fighter pilots and elite military units.</description>
+      <source url="https://feeds.simplecast.com/wgl4xEgL">EconTalk</source>
+      <itunes:duration>01:06:08</itunes:duration>
+    </item>
+    <item>
+      <title>EconTalk — How We Tamed Ourselves and Invented Good and Evil (with Hanno Sauer)</title>
+      <guid isPermaLink="false">f4e69597-51f2-4ce3-9252-c92d775ab435</guid>
+      <enclosure url="https://cdn.simplecast.com/media/audio/transcoded/14ea66f7-768f-433c-bff1-0b34ab517bf9/6fdba516-8381-43b0-b29f-59d05512b693/episodes/audio/group/d48f9c8d-68e0-45be-9ac4-6b777ff5a358/group-item/04669511-5b20-4571-9816-728becd3b38e/128_default_tc.mp3?aid=rss_feed&amp;feed=wgl4xEgL" type="audio/mpeg" length="71499848" />
+      <pubDate>Mon, 9 Mar 2026 10:30:00 +0000</pubDate>
+      <link>https://www.econtalk.org/how-we-tamed-ourselves-and-invented-good-and-evil-with-hanno-sauer/</link>
+      <description>What if humanity's capacity for cruelty was actually one of our greatest moral achievements? That's just one of the provocative ideas philosopher Hanno Sauer explores in this conversation about his book The Invention of Good and Evil with EconTalk's Russ Roberts. Sauer tackles a fundamental puzzle: in a Darwinian world of selfish genes, how did humans become so extraordinarily cooperative? Sauer traces a fascinating journey from small hunter-gatherer bands to modern civilizations, revealing surprising mechanisms along the way--including the systematic killing of the most aggressive tribe members over millennia, which made humans the "golden retrievers of the primate kingdom." The conversation ranges from whether agriculture was history's worst mistake, to a spirited debate about religion and morality between Sauer (a German atheist who doesn't know any believers) and host Russ Roberts (a person of faith living in Israel).</description>
+      <source url="https://feeds.simplecast.com/wgl4xEgL">EconTalk</source>
+      <itunes:duration>01:14:10</itunes:duration>
+    </item>
+    <item>
+      <title>EconTalk — The Wonder of the Emergent Mind (with Gaurav Suri)</title>
+      <guid isPermaLink="false">59cd9608-af54-4dca-8c24-908d1878a676</guid>
+      <enclosure url="https://cdn.simplecast.com/audio/6fdba516-8381-43b0-b29f-59d05512b693/episodes/92a0aa77-5818-445d-9645-8e9ae94498ac/audio/489c4471-ca9b-4177-8b9f-000c02e5f8dd/default_tc.mp3?aid=rss_feed&amp;feed=wgl4xEgL" type="audio/mpeg" length="95995504" />
+      <pubDate>Mon, 17 Nov 2025 11:30:00 +0000</pubDate>
+      <link>https://www.econtalk.org/the-wonder-of-the-emergent-mind-with-gaurav-suri/</link>
+      <description>How is your brain like an ant colony? They both use simple parts following simple rules which allows the whole to be so much more than the sum of the parts. Listen as neuroscientist and author Gaurav Suri explains how the mind emerges from the neural network of the brain, why habits form, why intuition often knows before language does, and why our post-hoc explanations can mislead us. The conversation then grapples with free will and responsibility without mysticism. Ultimately, Suri remains in awe of the emergent mind and at the end of the conversation makes the case for the essential importance of kindness and forgiveness.</description>
+      <source url="https://feeds.simplecast.com/wgl4xEgL">EconTalk</source>
+      <itunes:duration>01:39:40</itunes:duration>
+    </item>
+    <item>
+      <title>EconTalk — How Did America Build the Arsenal of Democracy? (with Brian Potter)</title>
+      <guid isPermaLink="false">ff9fb82c-f9f2-4f72-8397-356c0593c936</guid>
+      <enclosure url="https://cdn.simplecast.com/audio/6fdba516-8381-43b0-b29f-59d05512b693/episodes/81630fe6-e7d8-4dae-88c9-95b0c329d337/audio/ab074b28-e279-482b-9c23-0e019e822c01/default_tc.mp3?aid=rss_feed&amp;feed=wgl4xEgL" type="audio/mpeg" length="62782462" />
+      <pubDate>Mon, 15 Sep 2025 10:30:00 +0000</pubDate>
+      <link>https://www.econtalk.org/how-did-america-build-the-arsenal-of-democracy-with-brian-potter/</link>
+      <description>American manufacturing of aircraft during WWII dwarfed that of its enemies. By the end of the war, an American assembly line was producing a B-24 bomber in less than an hour. But that success was far from inevitable. Structural engineer and writer Brian Potter speaks with EconTalk's Russ Roberts about the logistical challenges of ramping up production from virtually nothing, and the incredible balance of precision and improvisation required to respond to constantly changing aircraft designs. They also discuss the limits of industrial mobilization, why early preparation proved so critical, the role of women in the production process, and what lessons this experience can offer today's debates about supply chains and defense readiness.</description>
+      <source url="https://feeds.simplecast.com/wgl4xEgL">EconTalk</source>
+      <itunes:duration>01:05:05</itunes:duration>
+    </item>
+    <item>
+      <title>EconTalk — The Past and Present of Privacy and Public Life (with Tiffany Jenkins)</title>
+      <guid isPermaLink="false">b311e3e0-0f96-4cdd-bc25-bf681d5ce4e7</guid>
+      <enclosure url="https://cdn.simplecast.com/audio/6fdba516-8381-43b0-b29f-59d05512b693/episodes/3c87293f-abb9-43a2-80d4-85f0f8761f11/audio/65987c66-6333-43db-a561-5f32c6567da8/default_tc.mp3?aid=rss_feed&amp;feed=wgl4xEgL" type="audio/mpeg" length="79961302" />
+      <pubDate>Mon, 12 May 2025 10:30:00 +0000</pubDate>
+      <link>https://www.econtalk.org/the-past-and-present-of-privacy-and-public-life-with-tiffany-jenkins/</link>
+      <description>A paradox of our time is our willingness to bare all to strangers while worrying about who exactly is watching us online and anywhere else. Listen as author Tiffany Jenkins discusses her book, Strangers and Intimates , with EconTalk's Russ Roberts. In this wide-ranging conversation, they explore the role of Martin Luther, J.S. Mill, reality TV, and social media, among other factors, in creating the norms of the public and private spheres over time and today.</description>
+      <source url="https://feeds.simplecast.com/wgl4xEgL">EconTalk</source>
+      <itunes:duration>01:22:59</itunes:duration>
+    </item>
+    <item>
+      <title>EconTalk — Fixing Sick Cities (with Alain Bertaud)</title>
+      <guid isPermaLink="false">374ae72b-ba68-421a-b655-880859829f31</guid>
+      <enclosure url="https://cdn.simplecast.com/audio/6fdba516-8381-43b0-b29f-59d05512b693/episodes/12bdf4eb-0668-474a-8895-8c3991e0c326/audio/9af17578-deff-4bde-8b1f-2982b917d471/default_tc.mp3?aid=rss_feed&amp;feed=wgl4xEgL" type="audio/mpeg" length="68194894" />
+      <pubDate>Mon, 23 Dec 2024 11:30:00 +0000</pubDate>
+      <link>https://www.econtalk.org/fixing-sick-cities-with-alain-bertaud/</link>
+      <description>Why are European cities charming and American cities often so charmless? Simple, says urbanist Alain Bertaud: most American cities are zoned for single-family housing. The result is not enough customers within walking distance of a business, and not enough parking for the customers who drive. Why American cities are zoned that way is related to culture and history. Hear Bertaud and EconTalk's Russ Roberts talk about urban problems and how to solve them--not through urban design or planning, but by respecting what makes each place unique.</description>
+      <source url="https://feeds.simplecast.com/wgl4xEgL">EconTalk</source>
+      <itunes:duration>01:10:44</itunes:duration>
+    </item>
+    <item>
+      <title>EconTalk — Erik Hoel on Consciousness, Free Will, and the Limits of Science</title>
+      <guid isPermaLink="false">7c527fe2-4cd1-4502-8ac8-7c01f7a79fe0</guid>
+      <enclosure url="https://cdn.simplecast.com/audio/6fdba516-8381-43b0-b29f-59d05512b693/episodes/6e23aa8e-c6cd-4e88-8af2-70e9a16da7e9/audio/467173eb-80eb-477d-81be-363c8b4c9d4e/default_tc.mp3?aid=rss_feed&amp;feed=wgl4xEgL" type="audio/mpeg" length="65174589" />
+      <pubDate>Mon, 24 Jul 2023 10:30:00 +0000</pubDate>
+      <link>https://www.econtalk.org/erik-hoel-on-consciousness-free-will-and-the-limits-of-science/</link>
+      <description>Neuroscientist and author Erik Hoel talks about his book, The World Behind the World , with EconTalk's Russ Roberts. Is it possible to reconcile the seemingly subjective inner world of human experience with the seemingly objective outer world of observation, measurement, and science? Despite the promise of neuroscience, Hoel argues that this reconciliation is surprisingly difficult. Join Hoel and Roberts for a wide-ranging exploration of what it means to be human and the limits of science in helping us understand who we are.</description>
+      <source url="https://feeds.simplecast.com/wgl4xEgL">EconTalk</source>
+      <itunes:duration>01:07:37</itunes:duration>
+    </item>
+    <item>
+      <title>EconTalk — Monica Guzman on Curiosity and Conversation in Contentious Times</title>
+      <guid isPermaLink="false">5e627bcf-8d28-411d-b9e5-5eb209a00108</guid>
+      <enclosure url="https://cdn.simplecast.com/audio/6fdba516-8381-43b0-b29f-59d05512b693/episodes/748a83e1-924c-4733-9b01-7ea20631f43a/audio/5151e689-2191-4235-9a23-544342396d56/default_tc.mp3?aid=rss_feed&amp;feed=wgl4xEgL" type="audio/mpeg" length="67869085" />
+      <pubDate>Mon, 12 Dec 2022 11:30:00 +0000</pubDate>
+      <link>https://www.econtalk.org/monica-guzman-on-curiosity-and-conversation-in-contentious-times/</link>
+      <description>In our highly polarized times, everyone seems obsessed with the truth: what is it, who has it, and which side's got it all wrong. What we don't seem to care about, says journalist Monica Guzman, is the truth behind perspectives other than our own. Listen as Guzman and host Russ Roberts discuss Guzman's book I Never Thought of It That Way , a call to get interested in the people behind the positions, and the experiences, hopes, and fears that lead to their beliefs. Guzman and Roberts also discuss the role of great questions in sparking meaningful conversations, and how we can not only get along with, but even learn from, those with whom we ardently disagree.</description>
+      <source url="https://feeds.simplecast.com/wgl4xEgL">EconTalk</source>
+      <itunes:duration>01:10:25</itunes:duration>
+    </item>
+    <item>
+      <title>EconTalk — Ian Leslie on Conflicted</title>
+      <guid isPermaLink="false">f8ace2c5-4eae-48a6-b2a5-f0aa4891f3eb</guid>
+      <enclosure url="https://cdn.simplecast.com/audio/6fdba516-8381-43b0-b29f-59d05512b693/episodes/c9a5e96c-9237-4593-874d-c015dcb18a3d/audio/32dc50fe-b250-4847-a21f-160141575d90/default_tc.mp3?aid=rss_feed&amp;feed=wgl4xEgL" type="audio/mpeg" length="35634361" />
+      <pubDate>Mon, 7 Jun 2021 10:30:00 +0000</pubDate>
+      <link>https://www.econtalk.org/ian-leslie-on-conflicted/</link>
+      <description>Author Ian Leslie talks about his book Conflicted with EconTalk host Russ Roberts. Leslie argues that, far from being a negative thing, conflict is often the essential ingredient that helps us get to the right answer or best solution. Because some of our best thinking comes in collaboration with others, learning how to disagree civilly when our views conflict is the key to productive conversation in business and in marriage. The conversation includes a surprising defense of confirmation bias.</description>
+      <source url="https://feeds.simplecast.com/wgl4xEgL">EconTalk</source>
+      <itunes:duration>01:14:01</itunes:duration>
+    </item>
     <item>
       <title>EconTalk — Desire, AI, and the Future of Work (with Adam Mastroianni)</title>
       <guid isPermaLink="false">2f264807-c912-4f4d-8d8f-dbc7eca66bb9</guid>
