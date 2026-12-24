@@ -2,6 +2,7 @@
 """Fetch candidate podcast episodes from RSS feeds in sources.yaml, including curated classics."""
 
 import argparse
+import concurrent.futures
 import datetime
 import email.utils
 import hashlib
@@ -229,6 +230,32 @@ def build_episode_dict(item: ET.Element, feed_url: str, show: str, language: str
     return ep
 
 
+def normalize_targets(raw_targets) -> list[tuple[str, str]]:
+    """Normalize feed targets from sources.yaml into (substring, optional_tag) pairs."""
+    out: list[tuple[str, str]] = []
+    if not raw_targets:
+        return out
+    for entry in raw_targets:
+        if isinstance(entry, str):
+            sub = entry.strip()
+            if sub:
+                out.append((sub, ""))
+        elif isinstance(entry, dict):
+            sub = (entry.get("match") or entry.get("title") or "").strip()
+            tag = (entry.get("tag") or entry.get("theme_tag") or "").strip()
+            if sub:
+                out.append((sub, tag))
+    return out
+
+
+def match_target(title: str, targets: list[tuple[str, str]]) -> tuple[bool, str]:
+    tl = title.lower()
+    for sub, tag in targets:
+        if sub.lower() in tl:
+            return True, tag
+    return False, ""
+
+
 def parse_feed_episodes(
     feed_url: str,
     show_override: str,
@@ -237,6 +264,7 @@ def parse_feed_episodes(
     per_feed: int,
     now: datetime.datetime,
     language_override: str = "",
+    targets: list | None = None,
 ):
     root = ET.fromstring(content)
     channel = root.find("channel")
@@ -260,6 +288,7 @@ def parse_feed_episodes(
     seen_guids = set()
 
     is_econtalk = "econtalk" in show.lower() or "simplecast.com/wgl4xegl" in feed_url.lower()
+    norm_targets = normalize_targets(targets)
 
     for item in items:
         title = (item.findtext("title") or "").strip()
@@ -281,29 +310,49 @@ def parse_feed_episodes(
         else:
             dt = dt.astimezone(datetime.timezone.utc)
 
+        # Check explicit feed targets (works for any feed) and EconTalk classic targets
+        hit_target, target_tag = match_target(title, norm_targets)
+        matched_econtalk_theme = None
+        if is_econtalk:
+            for target_title, theme_tag in ECONTALK_CURATED_TARGETS.items():
+                if target_title.lower() in title.lower():
+                    matched_econtalk_theme = theme_tag
+                    break
+
+        if hit_target:
+            ep_data["targeted"] = True
+            if target_tag:
+                ep_data["theme_tag"] = target_tag
+        if matched_econtalk_theme:
+            ep_data["targeted"] = True
+            ep_data["theme_tag"] = matched_econtalk_theme
+
         # 1. Check if matches recent cutoff
         if dt >= cutoff:
             recent_episodes.append(ep_data)
             seen_guids.add(guid)
             continue
 
-        # 2. For EconTalk, check if matches curated classic archive targets
-        if is_econtalk:
-            matched_theme = None
-            for target_title, theme_tag in ECONTALK_CURATED_TARGETS.items():
-                if target_title.lower() in title.lower():
-                    matched_theme = theme_tag
-                    break
-            if matched_theme:
-                ep_data["theme_tag"] = matched_theme
-                classic_episodes.append(ep_data)
-                seen_guids.add(guid)
+        # 2. Keep archive episodes matched by feed targets or EconTalk curated classics
+        if hit_target or matched_econtalk_theme:
+            classic_episodes.append(ep_data)
+            seen_guids.add(guid)
 
     recent_episodes.sort(key=lambda x: x["published"], reverse=True)
     selected_recent = recent_episodes[:per_feed]
 
-    # Combine selected recent with curated classics
-    combined = selected_recent + classic_episodes
+    # Combine selected recent with targeted/curated archive classics (dedup by guid)
+    combined = list(selected_recent)
+    recent_guids = {ep["guid"] for ep in selected_recent}
+    for ep in classic_episodes:
+        if ep["guid"] not in recent_guids:
+            combined.append(ep)
+    # Also ensure any recent episode that exceeded per_feed but matched a target is kept
+    for ep in recent_episodes[per_feed:]:
+        if (ep.get("targeted") or ep.get("theme_tag")) and ep["guid"] not in recent_guids:
+            combined.append(ep)
+            recent_guids.add(ep["guid"])
+
     combined.sort(key=lambda x: x["published"], reverse=True)
     return show, combined
 
@@ -326,15 +375,18 @@ def main():
     all_new_episodes = []
     feed_lang_map = {}
 
+    parsed_feed_entries = []
     for feed_entry in feeds:
         if isinstance(feed_entry, dict):
-            feed_url = feed_entry.get("url", "").strip()
-            show_title = feed_entry.get("title", "").strip()
+            feed_url = (feed_entry.get("url") or "").strip()
+            show_title = (feed_entry.get("title") or "").strip()
             feed_lang = normalize_language(feed_entry.get("language", ""))
+            feed_targets = feed_entry.get("targets") or []
         elif isinstance(feed_entry, str):
             feed_url = feed_entry.strip()
             show_title = ""
             feed_lang = ""
+            feed_targets = []
         else:
             continue
 
@@ -342,7 +394,10 @@ def main():
             continue
         if feed_lang:
             feed_lang_map[feed_url] = feed_lang
+        parsed_feed_entries.append((feed_url, show_title, feed_lang, feed_targets))
 
+    def _fetch_one(spec):
+        feed_url, show_title, feed_lang, feed_targets = spec
         try:
             req = urllib.request.Request(
                 feed_url,
@@ -358,14 +413,24 @@ def main():
                 args.per_feed,
                 now,
                 language_override=feed_lang,
+                targets=feed_targets,
             )
-            if episodes and not feed_lang and episodes[0].get("language"):
-                feed_lang_map[feed_url] = episodes[0]["language"]
-            print(f"{show or feed_url}: {len(episodes)} episode(s)")
-            all_new_episodes.extend(episodes)
+            return feed_url, show, feed_lang, episodes, None
         except Exception as e:
-            print(f"Warning: Failed to fetch feed '{feed_url}': {e}", file=sys.stderr)
+            return feed_url, show_title, feed_lang, [], e
+
+    max_workers = max(1, min(6, len(parsed_feed_entries)))
+    with concurrent.futures.ThreadPoolExecutor(max_workers=max_workers) as pool:
+        results = list(pool.map(_fetch_one, parsed_feed_entries))
+
+    for feed_url, show, feed_lang, episodes, err in results:
+        if err is not None:
+            print(f"Warning: Failed to fetch feed '{feed_url}': {err}", file=sys.stderr)
             continue
+        if episodes and not feed_lang and episodes[0].get("language"):
+            feed_lang_map[feed_url] = episodes[0]["language"]
+        print(f"{show or feed_url}: {len(episodes)} episode(s)")
+        all_new_episodes.extend(episodes)
 
     print(f"Total candidate episodes fetched: {len(all_new_episodes)}")
 
@@ -391,8 +456,8 @@ def main():
             inferred = feed_lang_map.get(ep_copy.get("feed_url", ""))
             if inferred:
                 ep_copy["language"] = inferred
-        # Preserve curated classic episodes even if older
-        if ep_copy.get("theme_tag"):
+        # Preserve targeted / curated archive episodes even if older than 180 days
+        if ep_copy.get("theme_tag") or ep_copy.get("targeted"):
             kept_old.append(ep_copy)
             continue
         pub_iso = ep_copy.get("published", "")
@@ -408,11 +473,11 @@ def main():
         kept_old.append(ep_copy)
 
     merged = all_new_episodes + kept_old
-    merged.sort(key=lambda x: x.get("published", ""), reverse=True)
+    merged.sort(key=lambda x: (x.get("published", ""), x.get("id", "")), reverse=True)
 
     def _signature(eps: list[dict]) -> list[tuple]:
         return [
-            (ep.get("id"), ep.get("language") or "", ep.get("transcripts") or [])
+            (ep.get("id"), ep.get("language") or "", bool(ep.get("targeted")), ep.get("transcripts") or [])
             for ep in eps
         ]
 

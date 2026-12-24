@@ -1,15 +1,88 @@
-# Podcast feeds to scan for candidates. Filled from the AntennaPod OPML export (2026-11-20).
+# Podcast feeds to scan for candidates.
 # Each feed declares its ISO 639-1 language (en / ja) for routing into curated-en.xml / curated-ja.xml.
+# Optional `targets` lists episode title substrings to pull from the archive beyond the recent window
+# (and protect from 180-day pruning in candidates.json).
 feeds:
+  # --- English (en) ---
   - title: EconTalk
     url: https://feeds.simplecast.com/wgl4xEgL
     language: en
+
+  - title: Heavyweight
+    url: https://www.omnycontent.com/d/playlist/e73c998e-6e60-432f-8610-ae210140c5b1/afbd76b8-eff2-442a-b938-b28e0126edad/d08826cd-f888-4cd3-b700-b28e0126edbb/podcast.rss
+    language: en
+    targets:
+      - "#71 La Fortitudo"
+
+  - title: Conversations with Tyler
+    url: https://rss.libsyn.com/shows/137081/destinations/850607.xml
+    language: en
+    targets:
+      - "Alison Gopnik on Childhood Learning"
+
+  - title: Philosophy Bites
+    url: https://rss.libsyn.com/shows/18828/destinations/14010.xml
+    language: en
+    targets:
+      - "Donald Gillies on Wittgenstein and AI"
+
+  - title: Search Engine
+    url: https://rss.amperwave.net/v2/feed/audacynetwork/search-engine
+    language: en
+    targets:
+      - "Does anyone actually like their job? (classic)"
+
+  # --- Japanese (ja) ---
   - title: となりの雑談
     url: https://feeds.megaphone.fm/TBS6714057012
     language: ja
+
   - title: 歴史を面白く学ぶコテンラジオ （COTEN RADIO）
     url: https://anchor.fm/s/8c2088c/podcast/rss
     language: ja
+
   - title: 永井玲衣×長井優希乃『Wナガイと哲学対話』
     url: https://feed.sonicbowl.cloud/rss/eb8cdf54-d5e8-47c4-836b-0b2576c81572/
     language: ja
+
+  - title: 岸政彦のちくわ日記
+    url: https://anchor.fm/s/10937c65c/podcast/rss
+    language: ja
+    targets:
+      - "#001　いちばん行かん"
+
+  - title: 超相対性理論
+    url: https://anchor.fm/s/57a9101c/podcast/rss
+    language: ja
+    targets:
+      - "#136 人生は生まれで決まるのか？"
+      - "#137 人生は生まれで決まるのか？"
+      - "#138 人生は生まれで決まるのか？"
+      - "#139 人生は生まれで決まるのか？"
+      - "#140 雑談回〜自分の痛みは一般化できるのか？（その1）"
+      - "#141 雑談回〜自分の痛みは一般化できるのか？（その2）"
+      - "#260 自分の肩書き、どう使ってますか？"
+      - "#261 自分の肩書き、どう使ってますか？"
+      - "#262 自分の肩書き、どう使ってますか？"
+      - "#263 自分の肩書き、どう使ってますか？"
+
+  - title: 桃山商事
+    url: https://anchor.fm/s/4a4b16b8/podcast/rss
+    language: ja
+    targets:
+      - "沈黙はなぜ怖いのか"
+
+  - title: 土井善晴とクリス智子が料理を哲学するポッドキャスト
+    url: https://feed.sonicbowl.cloud/rss/8f949e41-a278-4923-8a28-a1b8e760de36/
+    language: ja
+    targets:
+      - "#1 人間は、料理をして人間になった。"
+
+  - title: a scope
+    url: https://anchor.fm/s/6958668c/podcast/rss
+    language: ja
+    targets:
+      - "#09 文化人類学で、あなたの価値観は根底から覆る"
+      - "#10 文化人類学者が、現地に2年間「浸かる」理由"
+      - "#11 コロナも経済も、文化人類学の研究対象になる"
+      - "#12 今日からできる「参与観察」のすすめ"

@@ -3,6 +3,13 @@
 
 Supports direct publishing by candidate IDs (--ids / --ids-file / --body-file --include-unchecked)
 as well as optional GitHub Issue checkbox sync (used by .github/workflows/sync_curated.yml).
+
+AntennaPod auto-download compatibility:
+- New items receive a fresh publish-time <pubDate> strictly later than the feed's existing maximum
+  <pubDate>, incrementing by 1 minute in the requested listening order (first item in batch =
+  earliest pubDate so Date-ascending queues play series in order).
+- Original publication date is prepended to <description> as "原发布：YYYY-MM-DD".
+- Existing items in the feed are left completely untouched.
 """
 
 import argparse
@@ -136,6 +143,43 @@ def parse_direct_ids(raw_ids: list[str] | None, ids_file: str | None) -> list[st
     return ids
 
 
+def parse_rfc822_utc(raw: str | None) -> datetime.datetime | None:
+    if not raw or not raw.strip():
+        return None
+    try:
+        dt = email.utils.parsedate_to_datetime(raw.strip())
+    except Exception:
+        return None
+    if dt is None:
+        return None
+    if dt.tzinfo is None:
+        return dt.replace(tzinfo=datetime.timezone.utc)
+    return dt.astimezone(datetime.timezone.utc)
+
+
+def extract_original_date_ymd(ep: dict) -> str:
+    published = (ep.get("published") or "").strip()
+    if re.match(r"^\d{4}-\d{2}-\d{2}", published):
+        return published[:10]
+    dt = parse_rfc822_utc(ep.get("pub_date"))
+    if dt is not None:
+        return dt.strftime("%Y-%m-%d")
+    return ""
+
+
+def build_description(ep: dict) -> str:
+    notes = (ep.get("notes") or "").strip()
+    orig_ymd = extract_original_date_ymd(ep)
+    if not orig_ymd:
+        return notes
+    prefix = f"原发布：{orig_ymd}"
+    if not notes:
+        return prefix
+    if notes.startswith("原发布："):
+        return notes
+    return f"{prefix}\n\n{notes}"
+
+
 def create_empty_rss_tree(lang: str) -> ET.ElementTree:
     meta = CHANNEL_DEFAULTS.get(lang, CHANNEL_DEFAULTS["en"])
     root = ET.Element("rss", {"version": "2.0"})
@@ -148,7 +192,7 @@ def create_empty_rss_tree(lang: str) -> ET.ElementTree:
     return ET.ElementTree(root)
 
 
-def create_item_element(ep: dict) -> ET.Element:
+def create_item_element(ep: dict, pub_dt: datetime.datetime) -> ET.Element:
     item = ET.Element("item")
 
     show = (ep.get("show") or "").strip()
@@ -169,13 +213,13 @@ def create_item_element(ep: dict) -> ET.Element:
     ET.SubElement(item, "enclosure", enclosure_attrs)
 
     pub_date_elem = ET.SubElement(item, "pubDate")
-    pub_date_elem.text = (ep.get("pub_date") or "").strip()
+    pub_date_elem.text = email.utils.format_datetime(pub_dt)
 
     link_elem = ET.SubElement(item, "link")
     link_elem.text = (ep.get("link") or "").strip()
 
     desc_elem = ET.SubElement(item, "description")
-    desc_elem.text = ep.get("notes") or ""
+    desc_elem.text = build_description(ep)
 
     feed_url = (ep.get("feed_url") or "").strip()
     if show or feed_url:
@@ -204,7 +248,12 @@ def create_item_element(ep: dict) -> ET.Element:
     return item
 
 
-def write_episodes_to_rss(rss_path: str, episodes: list[dict], default_lang: str = "en") -> int:
+def write_episodes_to_rss(
+    rss_path: str,
+    episodes: list[dict],
+    default_lang: str = "en",
+    now: datetime.datetime | None = None,
+) -> int:
     ET.register_namespace("itunes", ITUNES_NS)
     ET.register_namespace("podcast", PODCAST_NS)
 
@@ -220,11 +269,16 @@ def write_episodes_to_rss(rss_path: str, episodes: list[dict], default_lang: str
         sys.exit(1)
 
     existing_guids = set()
+    max_existing_dt: datetime.datetime | None = None
     for item in channel.findall("item"):
         guid_elem = item.find("guid")
         if guid_elem is not None and guid_elem.text:
             existing_guids.add(guid_elem.text.strip())
+        item_dt = parse_rfc822_utc(item.findtext("pubDate"))
+        if item_dt is not None and (max_existing_dt is None or item_dt > max_existing_dt):
+            max_existing_dt = item_dt
 
+    # Preserve exact input (listening) order; skip duplicates already in feed
     episodes_to_add = []
     for ep in episodes:
         guid = (ep.get("guid") or "").strip()
@@ -236,12 +290,29 @@ def write_episodes_to_rss(rss_path: str, episodes: list[dict], default_lang: str
     if not episodes_to_add:
         return 0
 
-    # Sort newly added episodes newest first
-    episodes_to_add.sort(key=lambda x: x.get("published", ""), reverse=True)
+    # Base pubDate: current UTC publish time, strictly later than existing max pubDate
+    if now is None:
+        now_utc = datetime.datetime.now(datetime.timezone.utc).replace(microsecond=0)
+    elif now.tzinfo is None:
+        now_utc = now.replace(tzinfo=datetime.timezone.utc, microsecond=0)
+    else:
+        now_utc = now.astimezone(datetime.timezone.utc).replace(microsecond=0)
+
+    if max_existing_dt is not None and now_utc <= max_existing_dt:
+        base_dt = max_existing_dt + datetime.timedelta(minutes=1)
+    else:
+        base_dt = now_utc
+
+    # Assign monotonically increasing pubDate (+1 min per episode) in listening order:
+    # first episode in batch gets earliest pubDate, last gets latest.
+    stamped = [
+        (ep, base_dt + datetime.timedelta(minutes=idx))
+        for idx, ep in enumerate(episodes_to_add)
+    ]
 
     # Update or add channel <lastBuildDate>
-    now = datetime.datetime.now(datetime.timezone.utc)
-    rfc822_date = email.utils.format_datetime(now)
+    lbd_dt = max(now_utc, stamped[-1][1])
+    rfc822_date = email.utils.format_datetime(lbd_dt)
     lbd = channel.find("lastBuildDate")
     if lbd is not None:
         lbd.text = rfc822_date
@@ -258,22 +329,25 @@ def write_episodes_to_rss(rss_path: str, episodes: list[dict], default_lang: str
         else:
             channel.append(lbd)
 
-    # Insert items at the top of the item list (newest-added first)
+    # Insert items at the top of the item list, newest pubDate first,
+    # keeping existing older items untouched below.
     first_item_idx = None
     for idx, child in enumerate(list(channel)):
         if child.tag == "item":
             first_item_idx = idx
             break
 
-    for offset, ep in enumerate(episodes_to_add):
-        item_elem = create_item_element(ep)
+    for offset, (ep, pub_dt) in enumerate(reversed(stamped)):
+        item_elem = create_item_element(ep, pub_dt)
         if first_item_idx is None:
             channel.append(item_elem)
         else:
             channel.insert(first_item_idx + offset, item_elem)
+
+    for ep, pub_dt in stamped:
         show = (ep.get("show") or "").strip()
         title = (ep.get("title") or "").strip()
-        print(f"Added to {rss_path}: {show} — {title} ({ep['id']})")
+        print(f"Added to {rss_path}: [{email.utils.format_datetime(pub_dt)}] {show} — {title} ({ep['id']})")
 
     ET.indent(tree, space="  ")
     out_dir = os.path.dirname(rss_path)
@@ -290,8 +364,8 @@ def main():
     parser = argparse.ArgumentParser(
         description="Publish curated episodes to language-specific RSS feeds (curated-en.xml / curated-ja.xml)"
     )
-    parser.add_argument("--ids", nargs="+", help="Direct candidate episode IDs to publish (space- or comma-separated)")
-    parser.add_argument("--ids-file", help="Path to file containing candidate episode IDs to publish")
+    parser.add_argument("--ids", nargs="+", help="Direct candidate episode IDs in desired listening order")
+    parser.add_argument("--ids-file", help="Path to file containing candidate episode IDs in listening order")
     parser.add_argument("--body-file", help="Path to markdown issue body file")
     parser.add_argument(
         "--include-unchecked",
@@ -307,7 +381,16 @@ def main():
         default=None,
         help="Optional single RSS path override (bypasses en/ja routing; primarily for custom tests)",
     )
+    parser.add_argument(
+        "--now",
+        default=None,
+        help="Optional ISO-8601 UTC timestamp override for deterministic testing",
+    )
     args = parser.parse_args()
+
+    now_override = None
+    if args.now:
+        now_override = datetime.datetime.fromisoformat(args.now.replace("Z", "+00:00"))
 
     selected_ids: list[str] = []
     if args.ids or args.ids_file:
@@ -362,7 +445,7 @@ def main():
 
     total_added = 0
     for (target_path, target_lang), eps in buckets.items():
-        total_added += write_episodes_to_rss(target_path, eps, default_lang=target_lang)
+        total_added += write_episodes_to_rss(target_path, eps, default_lang=target_lang, now=now_override)
 
     if total_added == 0:
         print("No new episodes to add.")

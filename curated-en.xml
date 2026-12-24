@@ -1,12 +1,63 @@
 <?xml version='1.0' encoding='utf-8'?>
-<rss xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" version="2.0">
+<rss xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:podcast="https://podcastindex.org/namespace/1.0" version="2.0">
   <channel>
     <title>Curated · English</title>
     <link>https://github.com/0hickenduck/podcast-curator</link>
     <description>Hand-picked English podcast episodes curated from followed feeds. Audio links point to the original publishers.</description>
     <language>en</language>
     <itunes:author>podcast-curator</itunes:author>
-    <lastBuildDate>Sun, 20 Dec 2026 12:03:02 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 18:43:34 +0000</lastBuildDate>
+    <item>
+      <title>Conversations with Tyler — Alison Gopnik on Childhood Learning, AI as a Cultural Technology, and Rethinking Nature vs. Nurture</title>
+      <guid isPermaLink="false">fe0861d6-bea7-4a9c-b713-760d8e7cecfe</guid>
+      <enclosure url="https://traffic.libsyn.com/secure/cowenconvos/CWT-266-AlisonGopnik-Audio-Final-V2.mp3?dest-id=850607" type="audio/mpeg" length="51487554" />
+      <pubDate>Thu, 24 Dec 2026 18:43:34 +0000</pubDate>
+      <link>https://cowenconvos.libsyn.com/alison-gopnik-on-childhood-learning-ai-as-a-cultural-technology-and-rethinking-nature-vs-nurture</link>
+      <description>原发布：2025-12-17
+
+Help us keep the conversations going in 2026. Donate to Conversations with Tyler today. Alison Gopnik is both a psychologist and philosopher at Berkeley, studying how children construct theories of the world from limited data. Her central insight is that babies learn like scientists, running experiments and updating beliefs based on evidence. But Tyler wonders: are scientists actually good learners? It's a question that leads them into a wide-ranging conversation about what we've been systematically underestimating in young minds, what's wrong with simple nature-versus-nurture frameworks, and whether AI represents genuine intelligence or just a very sophisticated library. Tyler and Alison cover how children systematically experiment on the world and what study she'd run with $100 million, why babies are more conscious than adults and what consciousness even means, episodic memory and aphantasia, whether Freud got anything right about childhood and what's held up best from Piaget, how we should teach young children versus school-age kids, how AI should change K-12 education and Gopnik's case that it's a cultural technology rather than intelligence, whether the enterprise of twin studies makes sense and why she sees nature versus nurture as the wrong framework entirely, autism and ADHD as diagnostic categories, whether the success of her siblings belies her skepticism about genetic inheritance, her new project on the economics and philosophy of caregiving, and more. Read a full</description>
+      <source url="https://rss.libsyn.com/shows/137081/destinations/850607.xml">Conversations with Tyler</source>
+      <itunes:duration>01:01:18</itunes:duration>
+    </item>
+    <item>
+      <title>Search Engine — Does anyone actually like their job? (classic)</title>
+      <guid isPermaLink="false">06cb06d4-5f3a-11ef-92b8-8f6e43fcfb04</guid>
+      <enclosure url="https://pdst.fm/e/tracking.swap.fm/track/v9Uiw3bGr54f6BVZKSyc/pscrb.fm/rss/p/serve.castfire.com/audio/8239185/8239185_2026-04-14-013725.192.mp3?rssID=6042" type="audio/mpeg" length="58558589" />
+      <pubDate>Thu, 24 Dec 2026 18:42:34 +0000</pubDate>
+      <link />
+      <description>原发布：2025-02-28
+
+... Or, am I being lied to by a Brooklyn-based musician? At twenty-five, I had a question for The Hold Steady’s Craig Finn. This week, I finally got to ask it. Support the show</description>
+      <source url="https://rss.amperwave.net/v2/feed/audacynetwork/search-engine">Search Engine</source>
+      <itunes:duration>2439</itunes:duration>
+    </item>
+    <item>
+      <title>Philosophy Bites — Donald Gillies on Wittgenstein and AI</title>
+      <guid isPermaLink="false">e04e687e-f978-4913-a627-3ee8c1e05e9e</guid>
+      <enclosure url="https://traffic.libsyn.com/secure/philosophybites/Donald_Gillies_on_Wittgenstein_and_AI.mp3?dest-id=14010" type="audio/mpeg" length="10235450" />
+      <pubDate>Thu, 24 Dec 2026 18:41:34 +0000</pubDate>
+      <link>https://philosophybites.libsyn.com/donald-gillies-on-wittgenstein-and-ai</link>
+      <description>原发布：2026-12-21
+
+Ludwig Wittgenstein made a big impact on 20th Century Philosophy and continues to exert a significant influence on the subject. Accoridng to Donald Gillies, he also exerted an influence on AI, something that is not widely recognised.</description>
+      <source url="https://rss.libsyn.com/shows/18828/destinations/14010.xml">Philosophy Bites</source>
+      <itunes:duration>13:01</itunes:duration>
+    </item>
+    <item>
+      <title>Heavyweight — #71 La Fortitudo</title>
+      <guid isPermaLink="false">329970e5-1cd3-4ba8-9f72-b4f900234493</guid>
+      <enclosure url="https://prefix.up.audio/s/pdrl.fm/a95070/podtrac.com/pts/redirect.mp3/tracking.swap.fm/track/SxlTEPDY7xDg35RXkASs/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/afbd76b8-eff2-442a-b938-b28e0126edad/329970e5-1cd3-4ba8-9f72-b4f900234493/audio.mp3?utm_source=Podcast&amp;in_playlist=d08826cd-f888-4cd3-b700-b28e0126edbb" type="audio/mpeg" length="38622780" />
+      <pubDate>Thu, 24 Dec 2026 18:40:34 +0000</pubDate>
+      <link>https://omny.fm/shows/heavyweight/71-la-fortitudo</link>
+      <description>原发布：2026-11-05
+
+When Dan was 22, he lied his way into becoming the batting coach for La Fortitudo, one of Italy's most dominant professional baseball teams. What followed was the team's worst season in their history. 30 years later, Dan sets out to face his old teammates and come clean. See omnystudio.com/listener for privacy information.</description>
+      <source url="https://www.omnycontent.com/d/playlist/e73c998e-6e60-432f-8610-ae210140c5b1/afbd76b8-eff2-442a-b938-b28e0126edad/d08826cd-f888-4cd3-b700-b28e0126edbb/podcast.rss">Heavyweight</source>
+      <itunes:duration>2412</itunes:duration>
+      <podcast:transcript url="https://api.omny.fm/orgs/e73c998e-6e60-432f-8610-ae210140c5b1/clips/329970e5-1cd3-4ba8-9f72-b4f900234493/transcript?format=SubRip&amp;t=1793844763" type="application/srt" language="en" />
+      <podcast:transcript url="https://api.omny.fm/orgs/e73c998e-6e60-432f-8610-ae210140c5b1/clips/329970e5-1cd3-4ba8-9f72-b4f900234493/transcript?format=WebVTT&amp;t=1793844763" type="text/vtt" language="en" />
+      <podcast:transcript url="https://api.omny.fm/orgs/e73c998e-6e60-432f-8610-ae210140c5b1/clips/329970e5-1cd3-4ba8-9f72-b4f900234493/transcript?format=TextWithTimestamps&amp;t=1793844763" type="text/plain" language="en" />
+    </item>
     <item>
       <title>EconTalk — The Economics of Scarcity and the UNC-Duke Basketball Game (with Michael Munger)</title>
       <guid isPermaLink="false">84039269-3e8f-4e23-8656-b29cebc0587b</guid>
