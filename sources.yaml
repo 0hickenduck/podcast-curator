@@ -32,6 +32,66 @@ feeds:
     targets:
       - "Does anyone actually like their job? (classic)"
 
+  - title: "Sean Carroll's Mindscape: Science, Society, Philosophy, Culture, Arts, and Ideas"
+    url: https://rss.libsyn.com/shows/604590/destinations/5264190.xml
+    language: en
+    targets:
+      - "228 | Skye Cleary on Existentialism and Authenticity"
+
+  - title: Clearer Thinking with Spencer Greenberg
+    url: https://podcast.clearerthinking.org/rss.xml
+    language: en
+    targets:
+      - "What happens when you follow 100 self-help books to the letter? (with Kristen Meinzer)"
+
+  - title: Very Bad Wizards
+    url: https://rss.libsyn.com/shows/474285/destinations/4022211.xml
+    language: en
+    targets:
+      - 'Episode 193: Free Wanting (Frankfurt''s "Freedom of the Will and the Concept of a Person")'
+
+  - title: The Anthropocene Reviewed
+    url: https://rss.art19.com/the-anthropocene-reviewed
+    language: en
+    targets:
+      - "Googling Strangers and Kentucky Bluegrass"
+
+  - title: Five Questions
+    url: https://anchor.fm/s/1c9a2cf4/podcast/rss
+    language: en
+    targets:
+      - "Kieran Setiya"
+
+  - title: Social Science Bites
+    url: https://rss.libsyn.com/shows/36131/destinations/92665.xml
+    language: en
+    targets:
+      - "Gillian Sandstrom on Talking to Strangers"
+
+  - title: Hi-Phi Nation
+    url: https://feeds.acast.com/public/shows/69a1aa8467ae12eb0a8b58a7
+    language: en
+    targets:
+      - "Love in the Time of Replika"
+
+  - title: Overthink
+    url: https://rss.pdrl.fm/a67908/rss.art19.com/overthink
+    language: en
+    targets:
+      - "Envy"
+
+  - title: Rough Translation
+    url: https://feeds.npr.org/510324/podcast.xml
+    language: en
+    targets:
+      - "How To Speak Bad English"
+
+  - title: Beautiful Stories From Anonymous People
+    url: https://rss.pdrl.fm/dc6bba/feeds.libsyn.com/480264/rss/?redirect=false
+    language: en
+    targets:
+      - "Americanize My Accent"
+
   # --- Japanese (ja) ---
   - title: となりの雑談
     url: https://feeds.megaphone.fm/TBS6714057012
@@ -86,3 +146,87 @@ feeds:
       - "#10 文化人類学者が、現地に2年間「浸かる」理由"
       - "#11 コロナも経済も、文化人類学の研究対象になる"
       - "#12 今日からできる「参与観察」のすすめ"
+
+  - title: バイリンガルニュース (Bilingual News)
+    url: https://rss.libsyn.com/shows/46528/destinations/154797.xml
+    language: ja
+    targets:
+      - "742. バイリンガルニュース 12.17.26"
+
+  - title: 仕事の合間
+    url: https://anchor.fm/s/f0bce670/podcast/rss
+    language: ja
+    targets:
+      - "2026/11/20 【唐突にゲスト回】歴史社会学者・武田俊輔と語る"
+
+  - title: TBSラジオ『ジェーン・スーと堀井美香の「OVER THE SUN」』
+    url: https://feeds.megaphone.fm/TBS3429819532
+    language: ja
+    targets:
+      - "私の失敗今昔物語"
+
+  - title: "好書好日　本好きの昼休み"
+    url: https://feeds.megaphone.fm/TASC8310526194
+    language: ja
+    targets:
+      - "【ゲスト】『カレー移民の謎』室橋裕和さん"
+
+  - title: ほんのれんラジオ
+    url: https://anchor.fm/s/e05f3b5c/podcast/rss
+    language: ja
+    targets:
+      - "17-1. スマホ中毒、大丈夫？人類は1万6000年前から依存症に悩んできた!?"
+
+  - title: TAKRAM RADIO
+    url: https://feed.sonicbowl.cloud/rss/2d46c114-4574-4b1f-9aa7-2dd8a66f4f78/
+    language: ja
+    targets:
+      - "Vol.280 868kmをスマホなしで歩く〜自分の決断で人生を生きること"
+
+  - title: “依存症”digラジオ by Addiction Report
+    url: https://anchor.fm/s/f3330ec0/podcast/rss
+    language: ja
+    targets:
+      - "#15 あの芥川賞作家はアルコール依存一歩手前だった！？"
+
+  - title: 悩みに人類学で答えるラジオ Care Through Anthropology
+    url: https://anchor.fm/s/11ac5383c/podcast/rss
+    language: ja
+    targets:
+      - "手放す勇気とリミナリティ、何者でもない時間の価値。"
+
+  - title: ゲイで茶を沸かす
+    url: https://anchor.fm/s/a8f38ce0/podcast/rss
+    language: ja
+    targets:
+      - "こじらせ嫉妬座談会〜キラキラとモヤモヤ〜#J"
+
+  - title: 安住紳一郎の日曜天国
+    url: https://feeds.megaphone.fm/TBS2679398439
+    language: ja
+    targets:
+      - "2026.5.10「母さんの愉快な話」"
+
+  - title: 聞くCINRA
+    url: https://anchor.fm/s/d9c0e174/podcast/rss
+    language: ja
+    targets:
+      - "#99 生きるってなんだ？ 人生における「本当のコスパ」について穂村弘さんと考える"
+
+  - title: 奇奇怪怪
+    url: https://anchor.fm/s/1c492214/podcast/rss
+    language: ja
+    targets:
+      - "AIでつくる文章はなぜあんなにもキツいのか"
+
+  - title: コクヨ野外学習センター
+    url: https://anchor.fm/s/2e9ce194/podcast/rss
+    language: ja
+    targets:
+      - "働くことの人類学 ・第4話・前編「その日暮らし」のポテンシャル"
+
+  - title: To The Lighthouse - 視点と生活のラジオ -
+    url: https://anchor.fm/s/4756b840/podcast/rss
+    language: ja
+    targets:
+      - "#46 人生の岐路で、どう決断した方がいい？：L. A. ポール『今夜ヴァンパイアになる前に』"

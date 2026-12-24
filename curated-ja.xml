@@ -1,12 +1,183 @@
 <?xml version='1.0' encoding='utf-8'?>
-<rss xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" version="2.0">
+<rss xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:podcast="https://podcastindex.org/namespace/1.0" version="2.0">
   <channel>
     <title>Curated · 日本語</title>
     <link>https://github.com/0hickenduck/podcast-curator</link>
     <description>厳選した日本語ポッドキャストエピソード。音声リンクは元の配信元を参照します。</description>
     <language>ja</language>
     <itunes:author>podcast-curator</itunes:author>
-    <lastBuildDate>Thu, 24 Dec 2026 18:46:34 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 19:20:03 +0000</lastBuildDate>
+    <item>
+      <title>To The Lighthouse - 視点と生活のラジオ - — #46 人生の岐路で、どう決断した方がいい？：L. A. ポール『今夜ヴァンパイアになる前に』</title>
+      <guid isPermaLink="false">8f1343b3-efdd-4ec7-b7c8-6df8bc3cee84</guid>
+      <enclosure url="https://anchor.fm/s/4756b840/podcast/play/108708234/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-8-23%2F408006818-44100-2-63630b68f03b2.m4a" type="audio/x-m4a" length="47402435" />
+      <pubDate>Thu, 24 Dec 2026 19:20:03 +0000</pubDate>
+      <link>https://podcasters.spotify.com/pod/show/tothelighthouse/episodes/46-L--A-e38k0ua</link>
+      <description>原发布：2025-09-30
+
+京都市在住の哲学者が、身近なことから雑談するポッドキャスト番組。 今回から、毎月1日と15日、"ほぼ"２回更新を目指します（志は低めに）。 今回のテーマは、「人生の岐路での決断」。 過去回を消し、同じテーマで再収録／ローリー・アン・ポールの著作／ミルン『クマのプーさん』／ヴァンパイアになるとは？／色を見たことがないメアリー／認識的変容／個人的変容／変容的経験を選ぶときの非対称性／ポールのすごさ／実際に読んでね／あと告知 紹介した本： L. A. ポール『 今夜ヴァンパイアになる前に 』名古屋大学出版会 言葉の遊び場『 暮らしは、ことばでできている 』 『 50歳からの大人のエルマガジン ごはん 』LMAGA MOOK</description>
+      <source url="https://anchor.fm/s/4756b840/podcast/rss">To The Lighthouse - 視点と生活のラジオ -</source>
+      <itunes:duration>00:48:50</itunes:duration>
+      <podcast:transcript url="https://transcript-files.spotifycdn.com/0dInJZKDKMaZoF9z1JAlaI/73MEEL8rCDikaBobxQDAKS/transcript.srt" type="application/x-subrip" />
+    </item>
+    <item>
+      <title>コクヨ野外学習センター — 働くことの人類学 ・第4話・前編「その日暮らし」のポテンシャル</title>
+      <guid isPermaLink="false">9729cf1c-a544-45af-b396-bf348f9160d9</guid>
+      <enclosure url="https://anchor.fm/s/2e9ce194/podcast/play/21841759/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2020-9-29%2F123562430-44100-2-2e922413880d4.m4a" type="audio/x-m4a" length="45026301" />
+      <pubDate>Thu, 24 Dec 2026 19:19:03 +0000</pubDate>
+      <link>https://podcasters.spotify.com/pod/show/kcfr/episodes/4-elp2cv</link>
+      <description>原发布：2020-10-30
+
+「あらゆる仕事は“起業“」 「人生の勝算とは“外付けハードディスク“」 「権利と義務が相手を拘束する？」 『その日暮らしの人類学』『チョンキンマンションのボスは知っている』などのご著書でも知られる、立命館大学の小川さやかさんをお招きして、アフリカの古着商人たちや中国と行き来しながらビジネスを展開するタンザニア商人たちの生き方から、私たちがとらわれている働き方や時間の感覚を再考します。 文化人類学者の松村圭一郎さん（岡山大学）をホストに、毎回ゲストを交えてお届けする文化人類学者おふたりによるディープな対話「働くの人類学」の第4話前編。 【前編】 ・オレンジ売りと古着 ・ずる賢い人と付き合うことが重要 ・タンザニア流の仕事の流儀 ・大統領秘書から詐欺師まで？ ・他人はコントロールできなくていい ・支配関係を生まない社会 etc... 【出演】 小川さやかさん 立命館大学先端総合学術研究科・教授。専門は文化人類学。博士（地域研究）。主な著作に『都市を生きぬくための狡知』（世界思想社、2011年。第33回サントリー学芸賞）、『「その日暮らし」の人類学』（光文社、2016年）『チョンキンマンションのボスは知っている』（春秋社、2019年。第8回河合隼雄学芸賞、第51回大宅壮一ノンフィクション賞）。 松村圭一郎さん 岡山大学文学部准教授。エチオピアや中東をフィールドに市場と国家の関係などについて研究。『うしろめたさの人類学』で毎日出版文化賞特別賞。『これからの大学』『はみだしの人類学』『文化人類学の思考法』など。 【聞き手】 山下正太郎（コクヨ ワークスタイル研究所）＋若林恵（黒鳥社） 企画・制作：コクヨ ワークスタイル研究所＋黒鳥社 制作協力：宮野川真（ソングエクス・ジャズ） 音楽：森永泰弘 録音機材提供 : ティアック（株）</description>
+      <source url="https://anchor.fm/s/2e9ce194/podcast/rss">コクヨ野外学習センター</source>
+      <itunes:duration>00:46:24</itunes:duration>
+    </item>
+    <item>
+      <title>奇奇怪怪 — AIでつくる文章はなぜあんなにもキツいのか</title>
+      <guid isPermaLink="false">8fa9e6c2-aaa4-4a96-94b9-d79f22d2651d</guid>
+      <enclosure url="https://anchor.fm/s/1c492214/podcast/play/126130082/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-8-23%2F79eced4c-4c92-2be6-2103-e02971275312.mp3" type="audio/mpeg" length="87212157" />
+      <pubDate>Thu, 24 Dec 2026 19:18:03 +0000</pubDate>
+      <link>https://podcasters.spotify.com/pod/show/u98efu585au653fu535a/episodes/AI-e3p7mf2</link>
+      <description>原发布：2026-09-22
+
+第161号「気の悪さには共通項がある」 ✅QAは ①縦書きと横書きの差なに ②気の悪いもの募集 🏗️品品団地🏗️ ・お待ちしてます ⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠https://pinpin.tokyo/⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠ 📻団地ラジオでた📻（大量更新中） ⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠https://pinpin.tokyo/gaitoradio⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠ 🎮Discord 豆誌🎮 ⁠⁠⁠⁠⁠⁠https://discord.gg/2HbBuHMTbS⁠⁠⁠⁠⁠⁠ 📦品品電子版📦 ⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠https://pinpin.official.ec/⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠ 👅トピック👅 クリームシチュー需要論 / なめられてるもののオルタナ / 消えた初期『奇奇怪怪』 / 翌朝の自分に託す / 自分に合う文体問題 / 朝青龍系YouTube / ツイート形式で動画投稿 / 「楽しい」身体とは何か / 新潮と中黒文体 / ドパガキ時代の文章スタイル / サンプリングから千切るへ /横書きが持つ総覧性 / 本の風格とは何か / 意識が過去にしか向いていない「なぞり」 / クリエイティブが萎えるとき / 過去に対しての引力 / 気の悪さの正体 / 全員思ってるのに言わない空気 / エレファントインザルーム / つまらないはさっさとやめる胆力 / ここにいたくないという感覚 / 結局「スカす」とは / 「っぽさ」にいかずに済む料理 / つまらなさに素直になれるか / AI文章はなぜ気が悪いのか / 時代は「背負い」 / ネタバラシAIの冷め れつご告知📦 ・ドスライブ情報 ⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠https://linktr.ee/dosmonostres⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠ ・モノノアワレライブ情報ツアー ⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠https://t.pia.jp/pia/artist/artists.do?artistsCd=FA130002⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠</description>
+      <source url="https://anchor.fm/s/1c492214/podcast/rss">奇奇怪怪</source>
+      <itunes:duration>01:00:33</itunes:duration>
+    </item>
+    <item>
+      <title>聞くCINRA — #99 生きるってなんだ？ 人生における「本当のコスパ」について穂村弘さんと考える【聞くCINRA】</title>
+      <guid isPermaLink="false">cf382aff-8349-44af-9c07-aeab63ce0132</guid>
+      <enclosure url="https://anchor.fm/s/d9c0e174/podcast/play/104498287/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-5-23%2Fe89fb879-182a-18d4-e8eb-1a569a182064.mp3" type="audio/mpeg" length="60848905" />
+      <pubDate>Thu, 24 Dec 2026 19:17:03 +0000</pubDate>
+      <link>https://podcasters.spotify.com/pod/show/kiku-cinra/episodes/99--CINRA-e34jhlf</link>
+      <description>原发布：2025-06-23
+
+ゲストは前回に引き続き、歌人の穂村弘さん。 穂村さんが著書などを通じて発信する「生きる言葉」と「生きのびる言葉」の違いについて聞きました。人は生まれてきたら、リハーサルもなく、生きて死んでいく。そして、どんなに愛する人でも相手と変わってあげることはできない。そんな当たり前のことを私たちは忘れてしまいがち、と穂村さんはいいます。では、私たちは一体どう生きていけばいいのか…？ 哲学的なのに、同時にほっこり楽しいトークになっています！是非お聞きください。 ▼私達の生活には短歌的なOSが必要...？ ▼"生きるための言葉"と"生きのびるための言葉"の違い ▼なくなっても困らないものが本当に好きなもの ▼本当の「コストパフォーマンス」について考えたことある？ ▼短歌を作ってみたいと思った人におすすめの「最初の一歩」は？ ★★番組では皆様からのお便りを募集しています→https://forms.gle/G9DymcSnJtc3zQGF6 ◆出演 ・ゲスト：穂村弘さん（歌人） ・聞き手：杉浦太一（CINRAファウンダー） ・進行：南 麻理江（CINRAフェロー・株式会社湯気） ◆BGM作曲 UQiYO（ウキヨ） 東京を拠点に活動する音楽ユニット・プロジェクト 日常の音も取り込んだ多彩なサウンドに澄んだ歌声を乗せた、身体に浸透する音世界が特徴。 大国魂神社や府中市を描いた、最新アルバム「東源京」やシングル「Somber」は高い評価を受け、Apple Music年間TOP100曲に選出、米音楽雑誌の15Best Folk Albumにも選ばれた。 https://uqiyo.com/ Instagram: https://www.instagram.com/uqiyoofficial X: https://twitter.com/UQiYO Facebook: https://www.facebook.com/Uqiyo/ Youtube: https://www.youtube.com/user/UQiYO ◆CINRAについて 芸術文化をルーツとする「CINRA」は、ソーシャル×カルチャーをキーワードに、世界をよりよい場所にしたい、人生をよりよく生きたいという、あらゆる表現者の「クリエイティブな意思」を世の中に届けています。一人ひとりの情熱や違和感、問題意識に耳を澄ませ、社会や文化に好奇心を抱く人に向けて、情報を伝達するだけでなく、思いを媒介するメディアでありたいと考えています。 https://www.cinra.net/ https://twitter.com/CINRANET ※UDトークなどのアプリをご利用いただくことで、音声の可視化をサポートできます。今後も「聞くCINRA」ではアクセシビリティの向上を目指し、模索していきます。 ▼UDトークについて https://udtalk.jp/about/</description>
+      <source url="https://anchor.fm/s/d9c0e174/podcast/rss">聞くCINRA</source>
+      <itunes:duration>00:42:10</itunes:duration>
+    </item>
+    <item>
+      <title>安住紳一郎の日曜天国 — 2026.5.10「母さんの愉快な話」</title>
+      <guid isPermaLink="false">6f426df6-4c46-11f1-a974-87f1d6bbe1a3</guid>
+      <enclosure url="https://pdst.fm/e/pscrb.fm/rss/p/traffic.megaphone.fm/TBS5980150384.mp3?updated=1778400748" type="audio/mpeg" length="0" />
+      <pubDate>Thu, 24 Dec 2026 19:16:03 +0000</pubDate>
+      <link />
+      <description>原发布：2026-05-10
+
+Learn more about your ad choices. Visit podcastchoices.com/adchoices</description>
+      <source url="https://feeds.megaphone.fm/TBS2679398439">安住紳一郎の日曜天国</source>
+      <itunes:duration>1970</itunes:duration>
+    </item>
+    <item>
+      <title>ゲイで茶を沸かす — こじらせ嫉妬座談会〜キラキラとモヤモヤ〜#J</title>
+      <guid isPermaLink="false">e74c2382-a971-4b6c-a6c0-dfef73fee47b</guid>
+      <enclosure url="https://anchor.fm/s/a8f38ce0/podcast/play/121490866/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-5-15%2F426157102-44100-2-a78be15bfca32.m4a" type="audio/x-m4a" length="36467196" />
+      <pubDate>Thu, 24 Dec 2026 19:15:03 +0000</pubDate>
+      <link>https://podcasters.spotify.com/pod/show/gaydechawowakasu/episodes/J-e3kq3vi</link>
+      <description>原发布：2026-06-15
+
+〈Ep.236〉ジャスミンの夏の身支度についての話のあとに、本題は「嫉妬」について。固定MCのシュンとジャスミンそれぞれの「◯◯に嫉妬する」話を赤裸々に語っています。 🎵エンディング曲 YENO / WAVE Spotify、 Apple MUSICなど、音楽サブスクで聴けるようになりました🎵 また、YENO公式YouTubeにて、MVを配信中！ ⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠https://youtube.com/@yeno_btwnyesno?si=mLyQZsKMPnTuqwzo⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠ YENO公式Instagramもぜひフォローお願いします！⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠ ⁠⁠⁠⁠⁠⁠⁠⁠⁠ ⁠https://www.instagram.com/yeno_btwnyesno?igsh=cmg4NXBkMThkNzdo⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠ 👕 ゲイ茶オリジナルTシャツ発売中！ さらに、イベントで初お披露目になった ゲイ茶オリジナルTシャツ が通販でご購入いただけます。しかも今なら、イベントで配布した 特製ミニうちわ（茶マーク入り！） つき✨ぜひTシャツとうちわをセットでゲットしてください。 🛒通販はこちら👉⁠ ⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠ ⁠https://gaycha.booth.pm/items/7350895⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠ ⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠ 🌟 番組を気に入ったら、ぜひ「フォロー」や「レビュー」で応援してください！あなたの応援が、番組継続の原動力になります🔥 🎥 YouTubeチャンネルも更新中！ゲイ茶の“音声じゃない”姿も、たまに見られるかも…？ぜひチャンネル登録よろしくお願いします👇▶️ ⁠⁠⁠⁠⁠⁠⁠@gaydechawowakasu⁠⁠⁠⁠⁠⁠⁠ 🔗 番組SNS・グッズ・配信サイトのまとめリンクはこちら⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠ ⁠ 📮 オリジナルお便り募集中！テーマは“お茶”にまつわる言葉やことわざを使ったエピソード。たとえば…・「私の“沸いた”話」・「つい“茶を濁した”出来事」・「“泣きっ面に蜂”な経験」・「“急がば回れ”を実感した瞬間」などなど！ 通常回でも紹介するかも？もちろん、テーマに関係ないお便り（質問・相談・コメントなど）も大歓迎です！ 👉 投稿フォームはこちら ⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠（Spotifyで聴いている方は、エピソードページのアンケート機能からも送れます♪） 🎧 はじめての方におすすめのエピソード🍵 まずはこちらからどうぞ！番組の雰囲気がよく伝わる、おすすめ回を集めました👇 💌【お便り回】ep120 カミングアウトしてこない同僚との付き合い方と後輩指導で心がけていること▶ 職場でのモヤモヤ…どう向き合う？茶ガマたちのリアルで優しいアンサーに癒される！ 👥【全員集合回】ep31 カミングアウト体験談と新作BL朗読▶ 茶ガマ4人が勢ぞろい！カミングアウトのあれこれと、ちょっぴりアツいBL朗読も♡ 🌸【ジャスミン回】ep5 初デートはどういうコースがいい？▶ デートプランに悩む人、必聴！甘酸っぱくもリアルな初デート談義にキュン。 🪄【トトメス回】ep70 酒が招いた悲劇で急死に一生▶ 一歩間違えば大事故⁉︎ ちょっと怖くて、でも笑えるトトメスの酒エピソード！ 👕【マッキー回】ep71 あんな男いたよね〜シリーズ①「転がりこませる男・転がりこむ男」▶ 恋バナ炸裂！思い出したくも笑っちゃう“あの男”話に共感＆爆笑必至。 気になるエピソー</description>
+      <source url="https://anchor.fm/s/a8f38ce0/podcast/rss">ゲイで茶を沸かす</source>
+      <itunes:duration>00:37:34</itunes:duration>
+      <podcast:transcript url="https://transcript-files.spotifycdn.com/0uhr6jQkqCLkCrfVCtF1W8/1C30OtMPxbNoHYb0UZXttU/transcript.srt" type="application/x-subrip" />
+    </item>
+    <item>
+      <title>悩みに人類学で答えるラジオ Care Through Anthropology — 手放す勇気とリミナリティ、何者でもない時間の価値。</title>
+      <guid isPermaLink="false">substack:post:188140826</guid>
+      <enclosure url="https://anchor.fm/s/11ac5383c/podcast/play/130318244/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-29%2F437914110-44100-2-bc6c2f7ff99abbce.mp3" type="audio/mpeg" length="21583456" />
+      <pubDate>Thu, 24 Dec 2026 19:14:03 +0000</pubDate>
+      <link>https://podcasters.spotify.com/pod/show/care-through-anthropology/episodes/ep-e3t7gf4</link>
+      <description>原发布：2026-02-16
+
+順調なキャリアと収入をパタリ閉じる / うまくいっている私の返上 / 葛藤のアーカイブ / 何者でもない時間の恥ずかしさ / 新しい王が小屋で罵倒される儀式 / ビクター・ターナー / リミナリティ（境界状態） / 自分を透明にするプロセス / 変化の前の「受動的な無力さ」、などなど 質問：人類学を学びたい理由と、大学で学ぶ時間をつくるために手放したこと、手放した方法。音声ではもっといろいろ話していますが、下記は簡単な概要です。 ＜人類学を学ぶ理由は人への絶望＞ 人類学を学んでいると言うと、人間が好きと思われがちですがむしろ絶望している。SNSでのしょうもない炎上、理不尽な争いなど人生の中で繰り返していくと（炎上を繰り返すな）、人間って、なんて変で、救いようがないんだろうという絶望が生まれてくる。 人類学はそれでいうと、絶望と葛藤のアーカイブみたいなところあり。自分が抱えているどんな悩みも絶望も、過去に誰かが既に経験していて、それが人類学の論文として大抵記録されている。 「自分の悩みはユニークだと思っていたけれど、実は普通だった」 あるいは「普通だと思っていたことが、客観的に見れば変だった」 そうやって他者を知ることで自分を客観視できるということが人類学を学ぶことの大きな理由かもしれないです。 ＜手放すことについて：「リミナリティ」という宙ぶらりんな境界＞ 私は多くのものを爽快に手放してきた。順調だった仕事、収入、夫、実績、そして「東京でクリエイターとして活躍する自分」という謎ギラギラタグ。 こうした「古い状態を脱ぎ捨てたけれど、新しい状態にも至っていない」中間領域のことを、人類学では「リミナリティ（境界状態）」と呼ぶ。 ・転職活動中・卒業から就職までの間・入院中や療養中 こうした「何者でもない時間」は、社会的な役割から切り離されるため、猛烈な不安に襲われる。私も仕事をセーブしてから大学院に行くまでのリミナリティ期間には、「語学学校という誰でも行けるようなところ」に30歳超えて通う自分に恥ずかしさを感じていた。あと仕事の実績も止まるので、バリバリ働く仲間との距離に焦りを感じたりしていた。 ＜手放すことは脱穀である＞ イギリスの人類学者ヴィクター・ターナーは、このリミナリティを「墓場」であり「胎内（母体の中）」であると言っている。新しい自分として生まれ変わるためには、一度、過去の自分を殺さなければならない。鎧をすべて脱ぎ捨て、裸の「無」になる必要があるのだ。 「リミナリティ」の語源を遡ると、ゲルマン語で「打つ」や「脱穀する」という意味に繋がる。 穀物を殻から叩き出すような、あの打たれる苦しみ（つらい〜）。しかし、その厚い殻が破られた瞬間にこそ、普段は見えない「透明な領域」＝ 真実の価値観が姿を現すのだと。 何者でもない不安こそが、自分を透明にするプロセスがうまくいっている証拠と理解できてくると、今の混乱や虚無感も少しポジティブに捉えられる気もする。 人生は、そういうリミナリティの、脱皮の繰り返しである。手放すことや、それにより一時的に自分のタグを失うことは、本当に価値のある「穀物（本質）」を取り出すための、世界共通の不可欠な儀式なのである。 今もし宙ぶらりんで苦しい場所にいるのなら、透明になって、新しい自分に出会うための絶好の機会の中にいるのかもしれないです。 Today, I want to address a question from Akari san: I’d like to know why you decided to study a</description>
+      <source url="https://anchor.fm/s/11ac5383c/podcast/rss">悩みに人類学で答えるラジオ Care Through Anthropology</source>
+      <itunes:duration>00:22:28</itunes:duration>
+      <podcast:transcript url="https://transcript-files.spotifycdn.com/7sn1RrM2rAza7esWmIcGub/4AGURlnG6DmWyddfUQs8NJ/transcript.srt" type="application/x-subrip" />
+    </item>
+    <item>
+      <title>“依存症”digラジオ by Addiction Report — #15 あの芥川賞作家はアルコール依存一歩手前だった！？気が付けば「酒を飲むための人生」に…ゲスト：町田康【“依存症”digラジオ】</title>
+      <guid isPermaLink="false">b5a4ab1e-e502-46f1-9602-d523599c6cbe</guid>
+      <enclosure url="https://anchor.fm/s/f3330ec0/podcast/play/91570669/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2024-8-11%2F5928efa9-632f-1404-2c75-4130b0d78b7e.mp3" type="audio/mpeg" length="53746273" />
+      <pubDate>Thu, 24 Dec 2026 19:13:03 +0000</pubDate>
+      <link>https://podcasters.spotify.com/pod/show/addictionreport/episodes/15-dig-e2o911d</link>
+      <description>原发布：2024-09-13
+
+日本初の依存症専門オンラインメディア「Addiction Report」がお送りする音声番組「“依存症”digラジオ」。 毎回ゲストを迎え、さまざまな依存症に関するリアルをタブーなしで深掘りします。 ゲストは作家の町田康さんです。 ◆ゲスト 町田康：1981年、バンド「INU」のボーカルとしてメジャーデビュー。その後、1996年に作家としてデビューし、2000年に「きれぎれ」で芥川賞、2005年に「告白」で谷崎潤一郎賞、2008年に「宿屋めぐり」で野間文芸賞を受賞するなど、数々の賞を受賞。 ◆ホスト 聞き手：田中紀子（ギャンブル依存症問題を考える会・代表）、千葉雄登（Addiction Report・ライター） ◆Addiction Reportについて Addiction Reportは、公益社団法人「ギャンブル依存症問題を考える会」が運営する、国内初の依存症専門のオンラインメディアです。 科学的根拠に基づいた正確な情報と、回復者や専門家の声を届けることで、何かに依存せざるを得なかった人や家族の回復を応援します。そして、当事者への差別や偏見を払拭することを目指します。 ⁠https://addiction.report/⁠ ◆番組へのお便りを募集しています 番組へのご感想、お便りは下記のメールアドレス宛にお送りください。 お送りいただく際は、「“依存症”digラジオ」に関するご感想、お便りであることを明記いただけますと幸いです。 メールアドレス：digradio@addction.report</description>
+      <source url="https://anchor.fm/s/f3330ec0/podcast/rss">“依存症”digラジオ by Addiction Report</source>
+      <itunes:duration>00:37:18</itunes:duration>
+    </item>
+    <item>
+      <title>TAKRAM RADIO — Vol.280 868kmをスマホなしで歩く〜自分の決断で人生を生きること</title>
+      <guid isPermaLink="false">db9119b8-9a06-4167-a5cf-1d74219da7f6</guid>
+      <enclosure url="https://feed.sonicbowl.cloud/audio/db9119b8-9a06-4167-a5cf-1d74219da7f6/audio.mp3?updated=1750138271" type="audio/mpeg" length="65859118" />
+      <pubDate>Thu, 24 Dec 2026 19:12:03 +0000</pubDate>
+      <link>https://j-wave.podcast.sonicbowl.cloud/podcast/14d99821-6e2e-49c2-923b-08b626f187a4/episode/aeb6ca71-98d8-4347-84a8-1065960d20f6/</link>
+      <description>原发布：2025-03-27
+
+先週に続き元ブルーボトルコーヒージャパン代表の伊藤諒さんをゲストに迎えて『868kmをスマホなしで歩く〜自分の決断で人生を生きること』をテーマにトークセッションを行います。 ＜目次＞ 00:35 巡礼中に大きな影響を受けた本 05:27 スマホを持たず素足感覚で歩く理由 11:52 厳しい旅と経営の類似点 14:57 旅の始まりでのトラブル 18:27 旅を辞めないという決断 24:44 旅の中の幸せな２つのハイライト 34:35 カミーノのゴールに辿り着いた感覚 39:23 自分の決断で人生を生きること 42:16 リスナーへの『問い』 ＜ゲストプロフィール＞ 伊藤 諒（イトウ・リョウ） 元Blue Bottle Coffee Japan代表。 1982年東京都生まれ。東京大学卒業後、三井物産に入社。資源分野での物流/投資業務、経理業務を経験し、米国カリフォルニア大学バークレー校へMBA取得のため留学。留学期間中に米国ブルーボトルコーヒーにて日本事業立ち上げサポートのインターンとして勤務後、2016年5月にブルーボトルコーヒージャパンに入社。事業本部長として製造/物流/店舗開発等を担当し、2018年から韓国/香港の市場開拓及び事業立ち上げも兼任。2020年8月に代表に就任。2024年8月に同社を退職。</description>
+      <source url="https://feed.sonicbowl.cloud/rss/2d46c114-4574-4b1f-9aa7-2dd8a66f4f78/">TAKRAM RADIO</source>
+      <itunes:duration>00:45:44</itunes:duration>
+    </item>
+    <item>
+      <title>ほんのれんラジオ — 17-1. スマホ中毒、大丈夫？人類は1万6000年前から依存症に悩んできた!?</title>
+      <guid isPermaLink="false">c211d9e2-97b1-4c80-ae93-ef183c3c44dd</guid>
+      <enclosure url="https://anchor.fm/s/e05f3b5c/podcast/play/90104740/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2024-7-8%2F9ad5d7f6-d3b7-02cd-5b75-10aecfbc43b6.mp3" type="audio/mpeg" length="48694367" />
+      <pubDate>Thu, 24 Dec 2026 19:11:03 +0000</pubDate>
+      <link>https://podcasters.spotify.com/pod/show/honnorenradio/episodes/17-1--16000-e2ms9f4</link>
+      <description>原发布：2024-08-06
+
+今回から新テーマ！ ほんのれん vol.17「スマホ中毒？」です。 スマホやデジタルデバイスの登場によって、できるようになったことは？できなくなったことは？ 知らず知らずのうちに依存しがちなスマホやデジタルデバイスと、私たちはどう付き合っていけばいいのだろう。 脳科学や心理学や歴史など、多様な観点から考えていきます。 ＝＝＝＝＝＝ ＝＝＝＝＝＝ ＝＝＝＝＝＝ ＝＝＝＝＝＝ ＜今月のEditor’s Note＞ スマホ・サイボーグ 2024年の世界の統計レポートによると、16歳から64歳の インターネットユーザーは、1日平均6時間40分をスクリーンタイムに費やしているそうだ。年間で約101日に相当し、成人 期の17年以上をスマホを眺めている計算になる。 これをどう見るか。一瞬ゾッとするのだが、今や私たちは 24時間365日スマホと一緒にいるわけで、「ヒトとスマホの深 い仲」は、こんな数字では語れそうにない。 なにせスケジュールも、目的地へのルートも、家族の思い出も、財布も、気晴らしも、 絶対に晒せないような超個人情報も、すべてスマホの中なのだ。スマホは便利なツールを超えて、私たちの脳や心と一体化しているのかもしれない。 歴史をふり返ると、人類はさまざまな発明を繰り返し、そのたびに自分たちをもアップデートしてきた。認知科学者アンディ・クラークは、ヒトが道具を自らの一部として取り込んでいく特性を「人間は生まれながらのサイボーグだ」と言った。 スマホによってヒトはどう変わるのか。何を得て、何を失う のか。危険性はどこに潜んでいるのか。5冊の本で、問題を あぶり出してみたい。 （編集長・仁禮洋子） ＝＝＝＝＝＝ ＝＝＝＝＝＝ ＝＝＝＝＝＝ ＝＝＝＝＝＝ ▼エピソード目次 ・今月のテーマは「スマホ中毒」 ・「中毒」と「依存」はどう違う？ ・addictionの語源は「奴隷」 ・「ネット依存症判断テスト」やってみよう！ ・スマホで見ちゃうのは何？ YouTube？ゲーム？メルカリ？ ・一気にわかる依存症の歴史『僕らはそれに抵抗できない』より ・1万3000年前にも依存症患者がいた！？ ・粘土板にアヘン調合法を刻んだサマリア人 ・フロイトはなぜコカイン依存症になったのか？ ・コカ・コーラは南北戦争が生んだ ▼「スマホ中毒？」を考える「ほんのれん」旬感本はこちらの５冊！ （１）『スマホを捨てたい子どもたち ─ 野生に学ぶ「未知の時代」の生き方』山極寿一（著）ポプラ社 2020 （２）『 ATTENTION SPAN ( アテンション・スパン ) ─ デジタル時代の「集中力」の科学』グロリア・マーク（著） 依田卓巳（訳）日本経済新聞出版 2024 （３）『僕らはそれに抵抗できない ─ 「依存症ビジネス」のつくられかた』アダム・オルター（著）上原裕美子（訳）ダイヤモンド社 2019 （４）『習慣と脳の科学─どうしても変えられないのはどうしてか』 ラッセル・ A ・ポルドラック（著） 神谷之康（監訳） 児島修（訳） みすず書房 2023 （５）『人類を変えた7つの発明史 ─ 火からAIまで技術革新と歩んだホモ・サピエンスの20万年』Rootport（著）KADOKAWA 2024 ▼登場した本 『スマホ脳』アンデシュ・ハンセン (著), 久山葉子 (翻訳)新潮社 2020 『スティーブ・ジョブズ』ヤマザキ マリ (著), ウォルター・アイザックソン (原著)講談社 2013 『失われゆく我々の内なる地図 空間認知の隠れた役割』マイケル・ボンド (著), 竹内和世 (訳)</description>
+      <source url="https://anchor.fm/s/e05f3b5c/podcast/rss">ほんのれんラジオ</source>
+      <itunes:duration>00:33:48</itunes:duration>
+    </item>
+    <item>
+      <title>好書好日　本好きの昼休み — 【ゲスト】『カレー移民の謎』室橋裕和さん　日本のインドカレー店はなぜネパール人経営が多いのか？調べて分かったこと（本好きの昼休み#79）</title>
+      <guid isPermaLink="false">3b8b637b-4259-4ab4-91e3-7ca043fb28dd</guid>
+      <enclosure url="https://traffic.megaphone.fm/TASC6242341017.mp3" type="audio/mpeg" length="0" />
+      <pubDate>Thu, 24 Dec 2026 19:10:03 +0000</pubDate>
+      <link>https://podcasters.spotify.com/pod/show/kosho-kojitsu/episodes/79-e2jsbgn</link>
+      <description>原发布：2024-06-06
+
+ゲスト:室橋裕和さん（『カレー移民の謎』著者）、朴順梨さん（ライター） なぜ日本のインドカレー店にはネパール人経営の店が多いのか？ 素朴な疑問を調べていった室橋さんは、東京の老舗インドカレー店から名古屋へ、そしてネパールの山奥へと至る一本の線を発見します。話題の新著『カレー移民の謎』（集英社新書）について、ホットに語り合いました。 【記事はこちら】 「カレー移民の謎」室橋裕和さんインタビュー なぜインドカレーの店にネパール人経営が多いのか？ 【書籍情報】 室橋裕和『カレー移民の謎 日本を制覇する「インネパ」』（集英社新書） 💁‍♂️フォローお願いします！💁‍♀️ 好書好日 👉 https://book.asahi.com/ じんぶん堂👉 https://book.asahi.com/jinbun/ X(Twitter) 👉 @BOOK_asahi_com Facebook👉 @bookasahi Instagram👉 @kosho_kojitsu YouTube👉 https://www.youtube.com/@koshokojitsu メルマガ 👉 https://que.digital.asahi.com/question/10001565 #カレー移民の謎 #好書好日 #本好き Learn more about your ad choices. Visit megaphone.fm/adchoices</description>
+      <source url="https://feeds.megaphone.fm/TASC8310526194">好書好日　本好きの昼休み</source>
+      <itunes:duration>1725</itunes:duration>
+    </item>
+    <item>
+      <title>TBSラジオ『ジェーン・スーと堀井美香の「OVER THE SUN」』 — 私の失敗今昔物語</title>
+      <guid isPermaLink="false">e7eab0bc-cdbd-11f1-b94f-d38a338d0c98</guid>
+      <enclosure url="https://pdst.fm/e/pscrb.fm/rss/p/traffic.megaphone.fm/TBS8893068260.mp3" type="audio/mpeg" length="0" />
+      <pubDate>Thu, 24 Dec 2026 19:09:03 +0000</pubDate>
+      <link />
+      <description>原发布：2026-10-23
+
+Ep.313 Learn more about your ad choices. Visit podcastchoices.com/adchoices</description>
+      <source url="https://feeds.megaphone.fm/TBS3429819532">TBSラジオ『ジェーン・スーと堀井美香の「OVER THE SUN」』</source>
+      <itunes:duration>2860</itunes:duration>
+    </item>
+    <item>
+      <title>仕事の合間 — 2026/11/20 【唐突にゲスト回】歴史社会学者・武田俊輔と語る「ふるさと」「アドリブ」「メディア」「パートナーシップ」・社会運動と都市祭礼の計算されたアドリブ・メディアに出るとふるさとを感じる？</title>
+      <guid isPermaLink="false">d81b93b3-a7f8-4437-a341-a54cc7bf0311</guid>
+      <enclosure url="https://anchor.fm/s/f0bce670/podcast/play/129798708/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-20%2F437209278-44100-2-fe27c6fe7345d.m4a" type="audio/x-m4a" length="36693448" />
+      <pubDate>Thu, 24 Dec 2026 19:08:03 +0000</pubDate>
+      <link>https://podcasters.spotify.com/pod/show/tominaga-kyoko/episodes/20261120-e3snl3k</link>
+      <description>原发布：2026-11-20
+
+モジモジ系時評・宮田輝に寄せられたお手紙の話（24時間無料で全文読めます） h ttps://digital.asahi.com/articles/DA3S15255090.html?ptoken=01M7W50J3ZJXFARF9TKW05KSEX 朝日新聞・武田俊輔との対談 （24時間無料で全文読めます） https://digital.asahi.com/articles/AST3X12Q5T3XULLI001M.html?ptoken=01M7W523JCBECKV8K8JYSQF5T2 武田俊輔が倒れた時の記事（アーカイブがなく・・・インスタに飛びます） https://www.instagram.com/p/DFMFqfXyGTH/ CGTNの放送（アーカイブがなく・・・インスタに飛びます） https://www.instagram.com/reel/CuM1d2HMmBO/?utm_source=ig_web_copy_link&amp;hvrq=MzRlODBiNWFlZA==&amp;avpt=MzRlODBiNWFlZA==⁠</description>
+      <source url="https://anchor.fm/s/f0bce670/podcast/rss">仕事の合間</source>
+      <itunes:duration>00:37:48</itunes:duration>
+    </item>
+    <item>
+      <title>バイリンガルニュース (Bilingual News) — 742. バイリンガルニュース 12.17.26</title>
+      <guid isPermaLink="false">77a887f0-2cc2-457f-adc5-c6e0db18814a</guid>
+      <enclosure url="https://traffic.libsyn.com/secure/bilingualnews/121626.mp3?dest-id=154797" type="audio/mpeg" length="97111483" />
+      <pubDate>Thu, 24 Dec 2026 19:07:03 +0000</pubDate>
+      <link>https://bilingualnews.libsyn.com/742-121726</link>
+      <description>原发布：2026-12-17
+
+ワラビー運搬、仲間の死理解、脳内映像化、使い回し画像論文、など</description>
+      <source url="https://rss.libsyn.com/shows/46528/destinations/154797.xml">バイリンガルニュース (Bilingual News)</source>
+      <itunes:duration>01:41:10</itunes:duration>
+    </item>
     <item>
       <title>土井善晴とクリス智子が料理を哲学するポッドキャスト — #1 人間は、料理をして人間になった。</title>
       <guid isPermaLink="false">88764492-2d27-431e-8b44-32f7abf10511</guid>

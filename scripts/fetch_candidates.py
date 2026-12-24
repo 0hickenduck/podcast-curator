@@ -419,7 +419,7 @@ def main():
         except Exception as e:
             return feed_url, show_title, feed_lang, [], e
 
-    max_workers = max(1, min(6, len(parsed_feed_entries)))
+    max_workers = max(1, min(12, len(parsed_feed_entries)))
     with concurrent.futures.ThreadPoolExecutor(max_workers=max_workers) as pool:
         results = list(pool.map(_fetch_one, parsed_feed_entries))
 
